@@ -1,0 +1,6 @@
+=== scalar_gc.log ===
+Total GC Events: 220 | Total GC Pause: 160.51 ms | Max Pause: 9.62 ms | Total Heap Reclaimed: 15968 MB
+=== udf_gc.log ===
+Total GC Events: 150 | Total GC Pause: 164.05 ms | Max Pause: 7.26 ms | Total Heap Reclaimed: 16242 MB
+=== inline_gc.log ===
+Total GC Events: 122 | Total GC Pause: 104.65 ms | Max Pause: 8.80 ms | Total Heap Reclaimed: 12793 MB

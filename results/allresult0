@@ -1,0 +1,694 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+🚀 Running Standalone Pipeline [JMH BENCHMARK] in THROUGHPUT Mode...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT
+
+# Run progress: 0.00% complete, ETA 00:00:30
+# Fork: 1 of 1
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.056 ops/us
+# Warmup Iteration   2: 0.068 ops/us
+# Warmup Iteration   3: 0.068 ops/us
+# Warmup Iteration   4: 0.068 ops/us
+# Warmup Iteration   5: 0.068 ops/us
+Iteration   1: 0.068 ops/us
+Iteration   2: 0.068 ops/us
+Iteration   3: 0.068 ops/us
+Iteration   4: 0.068 ops/us
+Iteration   5: 0.068 ops/us
+Iteration   6: 0.068 ops/us
+Iteration   7: 0.068 ops/us
+Iteration   8: 0.068 ops/us
+Iteration   9: 0.068 ops/us
+Iteration  10: 0.068 ops/us
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT":
+  0.068 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.068, 0.068, 0.068), stdev = 0.001
+  CI (99.9%): [0.068, 0.068] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF
+
+# Run progress: 50.00% complete, ETA 00:00:15
+# Fork: 1 of 1
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.174 ops/us
+# Warmup Iteration   2: 0.235 ops/us
+# Warmup Iteration   3: 0.237 ops/us
+# Warmup Iteration   4: 0.237 ops/us
+# Warmup Iteration   5: 0.236 ops/us
+Iteration   1: 0.236 ops/us
+Iteration   2: 0.236 ops/us
+Iteration   3: 0.236 ops/us
+Iteration   4: 0.237 ops/us
+Iteration   5: 0.236 ops/us
+Iteration   6: 0.236 ops/us
+Iteration   7: 0.237 ops/us
+Iteration   8: 0.236 ops/us
+Iteration   9: 0.237 ops/us
+Iteration  10: 0.237 ops/us
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF":
+  0.236 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.236, 0.236, 0.237), stdev = 0.001
+  CI (99.9%): [0.236, 0.237] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:30
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                        Mode  Cnt  Score    Error   Units
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT      thrpt   10  0.068 ±  0.001  ops/us
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF  thrpt   10  0.236 ±  0.001  ops/us
+
+=================================================================
+📊 STANDARDIZED STANDALONE PERFORMANCE RESULTS (allresult0)
+=================================================================
+📊 benchmark1_ScalarCooleyTukeyDIT Throughput: 68,349.77 frames/sec
+📊 benchmark2_VectorizedCooleyTukeyDIF Throughput: 236,414.76 frames/sec
+🏁 Standalone benchmark iteration runs completed cleanly.
+WARNING: Using incubator modules: jdk.incubator.vector
+=================================================================
+  VERIFYING COOLEY-TUKEY FFT ALGORITHMS (N=1024)                 
+=================================================================
+
+-----------------------------------------------------------------
+ ALGORITHM OUTPUT: 1. Scalar Cooley-Tukey DIT
+-----------------------------------------------------------------
+  Index [   0]:    524800.0000 +         0.0000i
+  Index [   1]:      -511.9943 +    166885.5313i
+  Index [   2]:      -511.9972 +     83441.9844i
+  Index [   3]:      -511.9999 +     55627.1094i
+  ...
+
+-----------------------------------------------------------------
+ ALGORITHM OUTPUT: 2. Vectorized Cooley-Tukey DIF
+-----------------------------------------------------------------
+  Index [   0]:    524800.0000 +         0.0000i
+  Index [   1]:      -512.0000 +    166885.5313i
+  Index [   2]:      -512.0000 +     83441.9844i
+  Index [   3]:      -512.0000 +     55627.1172i
+  ...
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT
+
+# Run progress: 0.00% complete, ETA 00:00:30
+# Fork: 1 of 1
+# Preparing profilers: LinuxPerfNormProfiler 
+# Profilers consume stderr from target VM, use -v EXTRA to copy to console
+# Warmup Iteration   1: 0.057 ops/us
+# Warmup Iteration   2: 0.068 ops/us
+# Warmup Iteration   3: 0.068 ops/us
+# Warmup Iteration   4: 0.068 ops/us
+# Warmup Iteration   5: 0.068 ops/us
+Iteration   1: 0.068 ops/us
+Iteration   2: 0.068 ops/us
+Iteration   3: 0.068 ops/us
+Iteration   4: 0.068 ops/us
+Iteration   5: 0.068 ops/us
+Iteration   6: 0.068 ops/us
+Iteration   7: 0.068 ops/us
+Iteration   8: 0.068 ops/us
+Iteration   9: 0.068 ops/us
+Iteration  10: 0.068 ops/us
+# Processing profiler results: LinuxPerfNormProfiler 
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT":
+  0.068 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.068, 0.068, 0.068), stdev = 0.001
+  CI (99.9%): [0.068, 0.068] (assumes normal distribution)
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:CPI":
+  0.193 clks/insn
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:IPC":
+  5.179 insns/clk
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-load-misses":
+  7.995 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-loads":
+  70047.949 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-stores":
+  24283.699 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-icache-load-misses":
+  10.167 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-load-misses":
+  0.128 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-loads":
+  0.173 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-store-misses":
+  0.025 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-stores":
+  0.141 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:branch-misses":
+  69.752 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:branches":
+  38547.006 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:cycles":
+  64451.648 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-load-misses":
+  0.014 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-loads":
+  70097.247 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-store-misses":
+  0.064 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-stores":
+  24297.029 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:iTLB-load-misses":
+  0.014 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:instructions":
+  333780.184 #/op
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 10 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF
+
+# Run progress: 50.00% complete, ETA 00:00:15
+# Fork: 1 of 1
+# Preparing profilers: LinuxPerfNormProfiler 
+# Profilers consume stderr from target VM, use -v EXTRA to copy to console
+# Warmup Iteration   1: 0.189 ops/us
+# Warmup Iteration   2: 0.238 ops/us
+# Warmup Iteration   3: 0.237 ops/us
+# Warmup Iteration   4: 0.238 ops/us
+# Warmup Iteration   5: 0.238 ops/us
+Iteration   1: 0.237 ops/us
+Iteration   2: 0.238 ops/us
+Iteration   3: 0.238 ops/us
+Iteration   4: 0.238 ops/us
+Iteration   5: 0.238 ops/us
+Iteration   6: 0.238 ops/us
+Iteration   7: 0.238 ops/us
+Iteration   8: 0.237 ops/us
+Iteration   9: 0.237 ops/us
+Iteration  10: 0.237 ops/us
+# Processing profiler results: LinuxPerfNormProfiler 
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF":
+  0.238 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.237, 0.238, 0.238), stdev = 0.001
+  CI (99.9%): [0.237, 0.238] (assumes normal distribution)
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:CPI":
+  0.221 clks/insn
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:IPC":
+  4.533 insns/clk
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-load-misses":
+  18.608 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-loads":
+  16008.450 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-stores":
+  4803.674 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-icache-load-misses":
+  2.656 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-load-misses":
+  0.046 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-loads":
+  0.082 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-store-misses":
+  0.002 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-stores":
+  0.029 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:branch-misses":
+  1.646 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:branches":
+  13550.858 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:cycles":
+  18226.266 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-load-misses":
+  0.018 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-loads":
+  15996.093 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-store-misses":
+  0.020 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-stores":
+  4797.284 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:iTLB-load-misses":
+  0.007 #/op
+
+Secondary result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:instructions":
+  82617.506 #/op
+
+
+# Run complete. Total time: 00:00:31
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                                              Mode  Cnt       Score    Error      Units
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT                            thrpt   10       0.068 ±  0.001     ops/us
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:CPI                        thrpt            0.193           clks/insn
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:IPC                        thrpt            5.179           insns/clk
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-load-misses      thrpt            7.995                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-loads            thrpt        70047.949                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-dcache-stores           thrpt        24283.699                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:L1-icache-load-misses      thrpt           10.167                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-load-misses            thrpt            0.128                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-loads                  thrpt            0.173                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-store-misses           thrpt            0.025                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:LLC-stores                 thrpt            0.141                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:branch-misses              thrpt           69.752                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:branches                   thrpt        38547.006                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:cycles                     thrpt        64451.648                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-load-misses           thrpt            0.014                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-loads                 thrpt        70097.247                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-store-misses          thrpt            0.064                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:dTLB-stores                thrpt        24297.029                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:iTLB-load-misses           thrpt            0.014                #/op
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT:instructions               thrpt       333780.184                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF                        thrpt   10       0.238 ±  0.001     ops/us
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:CPI                    thrpt            0.221           clks/insn
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:IPC                    thrpt            4.533           insns/clk
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-load-misses  thrpt           18.608                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-loads        thrpt        16008.450                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-dcache-stores       thrpt         4803.674                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:L1-icache-load-misses  thrpt            2.656                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-load-misses        thrpt            0.046                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-loads              thrpt            0.082                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-store-misses       thrpt            0.002                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:LLC-stores             thrpt            0.029                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:branch-misses          thrpt            1.646                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:branches               thrpt        13550.858                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:cycles                 thrpt        18226.266                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-load-misses       thrpt            0.018                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-loads             thrpt        15996.093                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-store-misses      thrpt            0.020                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:dTLB-stores            thrpt         4797.284                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:iTLB-load-misses       thrpt            0.007                #/op
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF:instructions           thrpt        82617.506                #/op
+:: initializing oneAPI environment ...
+   bash: BASH_VERSION = 5.3.9(1)-release
+   args: Using "$@" for setvars.sh arguments: 
+:: vtune -- latest
+:: oneAPI environment initialized ::
+ 
+vtune: Warning: To profile kernel modules during the session, make sure they are available in the /lib/modules/kernel_version/ location.
+vtune: Collection started. To stop the collection, either press CTRL-C or enter from another console window: vtune -r /path/to/flink-fft-benchmarks/vtune_fft_results7 -command stop.
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+# WARNING: JMH lock is ignored by user request, make sure no other JMH instances are running
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: -Djava.tool.options= --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT
+
+# Run progress: 0.00% complete, ETA 00:00:16
+# Fork: 1 of 1
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.054 ops/us
+# Warmup Iteration   2: 0.065 ops/us
+# Warmup Iteration   3: 0.065 ops/us
+Iteration   1: 0.066 ops/us
+Iteration   2: 0.066 ops/us
+Iteration   3: 0.066 ops/us
+Iteration   4: 0.066 ops/us
+Iteration   5: 0.066 ops/us
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT":
+  0.066 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.066, 0.066, 0.066), stdev = 0.001
+  CI (99.9%): [0.065, 0.066] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.4.1, OpenJDK 64-Bit Server VM, 25.0.4.1+1-1-26.04.4-Ubuntu
+# VM invoker: /usr/lib/jvm/java-25-openjdk-amd64/bin/java
+# VM options: -Djava.tool.options= --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED -XX:+UnlockDiagnosticVMOptions -XX:+UseSuperWord -Xms16g -Xmx16g -XX:CompileThreshold=100
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF
+
+# Run progress: 50.00% complete, ETA 00:00:08
+# Fork: 1 of 1
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/path/to/flink-fft-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.159 ops/us
+# Warmup Iteration   2: 0.233 ops/us
+# Warmup Iteration   3: 0.234 ops/us
+Iteration   1: 0.234 ops/us
+Iteration   2: 0.234 ops/us
+Iteration   3: 0.234 ops/us
+Iteration   4: 0.234 ops/us
+Iteration   5: 0.234 ops/us
+
+
+Result "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF":
+  0.234 ±(99.9%) 0.001 ops/us [Average]
+  (min, avg, max) = (0.234, 0.234, 0.234), stdev = 0.001
+  CI (99.9%): [0.234, 0.234] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:17
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                        Mode  Cnt  Score    Error   Units
+FftFinalPerformanceHarness.benchmark1_ScalarCooleyTukeyDIT      thrpt    5  0.066 ±  0.001  ops/us
+FftFinalPerformanceHarness.benchmark2_VectorizedCooleyTukeyDIF  thrpt    5  0.234 ±  0.001  ops/us
+vtune: Collection stopped.
+vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_fft_results7'
+vtune: Executing actions 19 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
+vtune: Executing actions 19 % Resolving information for `libstdc++.so.6.0.35'  
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35'.
+vtune: Executing actions 19 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 20 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate file `nvme_core.ko'.
+vtune: Executing actions 20 % Resolving information for `libverify.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
+vtune: Executing actions 20 % Resolving information for `vmlinux'              
+vtune: Warning: Cannot locate file `nvme.ko'.
+vtune: Executing actions 20 % Resolving information for `[Compiled Java code]' 
+vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
+vtune: Executing actions 20 % Resolving information for `libjvm.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
+vtune: Executing actions 20 % Resolving information for `libz.so.1.3.1'        
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
+vtune: Executing actions 21 % Resolving information for dangling locations     
+vtune: Warning: Cannot locate file `i915.ko'.
+vtune: Executing actions 21 % Resolving information for `i915'                 
+vtune: Warning: Cannot locate file `kvm.ko'.
+vtune: Executing actions 22 % Resolving information for `libjimage.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
+vtune: Executing actions 22 % Resolving information for `libamplxe_samplingmrte
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
+vtune: Executing actions 75 % Generating a report                              Elapsed Time: 18.369s
+    Clockticks: 75,375,000,000
+    Instructions Retired: 333,595,000,000
+    CPI Rate: 0.226
+    Retiring: 74.2% of Pipeline Slots
+     | A high fraction of pipeline slots was utilized by useful work. While the
+     | goal is to make this metric value as big as possible, a high Retiring
+     | value for non-vectorized code could prompt you to consider code
+     | vectorization. Vectorization enables doing more computations without
+     | significantly increasing the number of instructions, thus improving the
+     | performance. Note that this metric value may be highlighted due to
+     | Microcode Sequencer (MS) issue, so the performance can be improved by
+     | avoiding using the MS.
+     |
+        Light Operations: 68.6% of Pipeline Slots
+         | CPU retired light-weight operations (ones which require no more than
+         | one uop) in a significant fraction of cycles. This correlates with
+         | total number of instructions used by the program. Focus on techniques
+         | that reduce instruction count or result in more efficient
+         | instructions generation such as vectorization. Optimum value of uops-
+         | per-instruction ratio is 1. While this is the most desirable metric,
+         | high values can also provide opportunities for performance
+         | optimizations.
+         |
+            FP Arithmetic: 11.8% of uOps
+                FP x87: 0.0% of uOps
+                FP Scalar: 9.1% of uOps
+                FP Vector: 2.7% of uOps
+                    128-bit FP Vector: 0.0% of uOps
+                    256-bit FP Vector: 0.0% of uOps
+                    512-bit FP Vector: 2.7% of uOps
+            Memory Operations: 18.6% of Pipeline Slots
+             | For a significant fraction of pipeline slots the CPU was retiring
+             | memory operations - uops for memory load or store accesses.
+             |
+            Branch Instructions: 11.2% of Pipeline Slots
+             | For a significant fraction of pipeline slots the CPU was retiring
+             | branch instructions.
+             |
+            Other: 27.0% of Pipeline Slots
+                Nop Instructions: 0.1% of Pipeline Slots
+        Heavy Operations: 5.6% of Pipeline Slots
+            Few Uops Instructions: 5.4% of Pipeline Slots
+            Microcode Sequencer: 0.2% of Pipeline Slots
+                Assists: 0.0% of Pipeline Slots
+                    FP Assists: 0.0% of Pipeline Slots
+                CISC: 0.2% of Pipeline Slots
+    Front-End Bound: 7.6% of Pipeline Slots
+        Front-End Latency: 4.6% of Pipeline Slots
+            ICache Misses: 1.3% of Clockticks
+                Code L2 Hit: 0.0% of Clockticks
+                Code L2 Miss: 2.2% of Clockticks
+            ITLB Misses: 1.2% of Clockticks
+                Code STLB Hit: 0.9% of Clockticks
+                Code STLB Miss: 0.3% of Clockticks
+                    Code STLB Miss 4K: 0.3% of Clockticks
+                    Code STLB Miss 2M: 0.0% of Clockticks
+            Branch Resteers: 2.9% of Clockticks
+                Mispredicts Resteers: 1.9% of Clockticks
+                Clears Resteers: 0.1% of Clockticks
+                Unknown Branches: 0.9% of Clockticks
+            MS Switches: 0.5% of Clockticks
+            Length Changing Prefixes: 0.0% of Clockticks
+            DSB Switches: 0.7% of Clockticks
+        Front-End Bandwidth: 3.1% of Pipeline Slots
+            Front-End Bandwidth MITE: 2.5% of Pipeline Slots
+                Decoder-0 Alone: 0.7% of Pipeline Slots
+                %MITE_4wide: 2.0% of Clockticks
+            Front-End Bandwidth DSB: 6.8% of Pipeline Slots
+            Front-End Bandwidth LSD: 0.0% of Pipeline Slots
+            MS: 0.2% of Pipeline Slots
+            (Info) DSB Coverage: 72.8%
+            (Info) LSD Coverage: 23.2%
+            (Info) DSB Misses: 1.5% of Pipeline Slots
+    Bad Speculation: 6.2% of Pipeline Slots
+        Branch Mispredict: 6.0% of Pipeline Slots
+            Other Mispredicts: 1.8% of Pipeline Slots
+        Machine Clears: 0.3% of Pipeline Slots
+            Other Nukes: 0.1% of Pipeline Slots
+    Back-End Bound: 11.9% of Pipeline Slots
+        Memory Bound: 2.6% of Pipeline Slots
+            L1 Bound: 2.8% of Clockticks
+                DTLB Overhead: 2.1% of Clockticks
+                    Load STLB Hit: 2.0% of Clockticks
+                    Load STLB Miss: 0.2% of Clockticks
+                        Load STLB Miss 4K: 0.0% of Clockticks
+                        Load STLB Miss 2M: 0.0% of Clockticks
+                        Load STLB Miss 1G: 0.0% of Clockticks
+                Loads Blocked by Store Forwarding: 0.1% of Clockticks
+                L1 Latency Dependency: 36.8% of Clockticks
+                Lock Latency: 0.0% of Clockticks
+                Split Loads: 0.0% of Clockticks
+                4K Aliasing: 2.8% of Clockticks
+                FB Full: 0.2% of Clockticks
+            L2 Bound: 0.6% of Clockticks
+                L2 Hit Latency: 5.9% of Clockticks
+            L3 Bound: 0.1% of Clockticks
+                Contested Accesses: 0.0% of Clockticks
+                Data Sharing: 0.0% of Clockticks
+                L3 Latency: 4.1% of Clockticks
+                SQ Full: 0.0% of Clockticks
+            DRAM Bound: 0.8% of Clockticks
+                Memory Bandwidth: 0.8% of Clockticks
+                Memory Latency: 2.2% of Clockticks
+            Store Bound: 0.1% of Clockticks
+                Store Latency: 0.9% of Clockticks
+                False Sharing: 0.0% of Clockticks
+                Split Stores: 0.0%
+                Streaming Stores: 0.0% of Clockticks
+                DTLB Store Overhead: 0.6% of Clockticks
+                    Store STLB Hit: 0.5% of Clockticks
+                    Store STLB Miss: 0.0% of Clockticks
+                        Store STLB Miss 4K: 0.0% of Clockticks
+                        Store STLB Miss 2M: 0.0% of Clockticks
+                        Store STLB Miss 1G: 0.0% of Clockticks
+        Core Bound: 9.3% of Pipeline Slots
+            Divider: 0.0% of Clockticks
+                FP Divider: 0.0% of Clockticks
+                INT Divider: 0.0% of Clockticks
+            Serializing Operations: 1.0% of Clockticks
+                Slow Pause: 0.0% of Clockticks
+            Port Utilization: 13.2% of Clockticks
+                Cycles of 0 Ports Utilized: 0.4% of Clockticks
+                    Mixing Vectors: 0.0% of Clockticks
+                Cycles of 1 Port Utilized: 5.1% of Clockticks
+                Cycles of 2 Ports Utilized: 10.4% of Clockticks
+                Cycles of 3+ Ports Utilized: 79.1% of Clockticks
+                    ALU Operation Utilization: 65.4% of Clockticks
+                        Port 0: 78.8% of Clockticks
+                        Port 1: 50.2% of Clockticks
+                        Port 5: 61.0% of Clockticks
+                        Port 6: 71.4% of Clockticks
+                    Load Operation Utilization: 49.8% of Clockticks
+                    Store Operation Utilization: 16.5% of Clockticks
+                Vector Capacity Usage (FPU): 27.8%
+                 | Vector Capacity Usage is low, which usually indicates the use
+                 | of floating point scalar instructions or vector instructions
+                 | with partial vector capacity. Explore the instruction mix
+                 | breakdown to learn more about vectorized code.
+                 |
+    Average CPU Frequency: 10.465 GHz
+    Total Thread Count: 135
+    Paused Time: 0s
+Effective CPU Utilization: 9.8%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.392 out of 4
+Collection and Platform Info
+    Application Command Line: java "--add-modules" "jdk.incubator.vector" "--add-opens" "java.base/java.nio=ALL-UNNAMED" "-Djmh.ignoreLock=true" "-cp" "target/benchmarks.jar" "org.openjdk.jmh.Main" "org.apache.flink.fft.benchmark.FftFinalPerformanceHarness" "-f" "1" "-wi" "3" "-i" "5" "-jvmArgs" "-Djava.tool.options=" 
+    Operating System: 7.0.0-38-generic DISTRIB_ID=Ubuntu DISTRIB_RELEASE=26.04 DISTRIB_CODENAME=resolute DISTRIB_DESCRIPTION="Ubuntu 26.04.1 LTS"
+    Computer Name: anon-linux-host
+    Result Size: 101.9 MB 
+    Collection start time: 15:03:19 12/10/2026 UTC
+    Collection stop time: 15:03:38 12/10/2026 UTC
+    Collector Type: Driverless Perf system-wide sampling
+    CPU
+        Name: Intel(R) microarchitecture code named Tigerlake
+        Frequency: 2.496 GHz
+        Logical CPU Count: 4
+        Cache Allocation Technology
+            Level 2 capability: available
+            Level 3 capability: not detected
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % done                                            

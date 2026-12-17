@@ -1,0 +1,4 @@
+java --add-modules=jdk.incubator.vector \
+     --add-opens=java.base/java.nio=ALL-UNNAMED \
+     -cp target/classes:$(mvn dependency:build-classpath -Dmdep.outputFile=/dev/stdout -q) \
+     org.apache.flink.fft.benchmark.FftAblationBenchmark | tee flink_ablationresult

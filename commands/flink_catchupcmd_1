@@ -1,0 +1,4 @@
+java --add-modules jdk.incubator.vector \
+     --add-opens java.base/java.nio=ALL-UNNAMED \
+     -cp target/benchmarks.jar \
+     org.apache.flink.fft.pipeline.LocalFlinkFftDriver udf kafka throughput 28786

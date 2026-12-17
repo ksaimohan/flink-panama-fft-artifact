@@ -1,0 +1,6 @@
+=== scalar_gc.jfr ===
+JFR GC Count: 112 | Sum Duration: 191.35 ms | Max Duration: 27.90 ms
+=== udf_gc.jfr ===
+JFR GC Count: 77 | Sum Duration: 190.23 ms | Max Duration: 35.90 ms
+=== inline_gc.jfr ===
+JFR GC Count: 63 | Sum Duration: 141.78 ms | Max Duration: 31.80 ms

@@ -1,0 +1,10 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [UDF + KAFKA] in THROUGHPUT Mode (Limit: 28,786 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkae990200b-b583-4d90-ac8a-acbfde63a4e1.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+🏁 Target frame limit reached (28,786) in 1.087 seconds (26482.06 frames/sec). Exiting...

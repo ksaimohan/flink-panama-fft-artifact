@@ -1,0 +1,7 @@
+for f in scalar_gc.jfr udf_gc.jfr inline_gc.jfr; do
+  echo "=== $f ==="
+  jfr print --events jdk.GarbageCollection "$f" | awk '
+    /duration =/ { count++; val=$3; sum+=val; if(val>max) max=val }
+    END { printf "JFR GC Count: %d | Sum Duration: %.2f ms | Max Duration: %.2f ms\n", count, sum, max }
+  '
+done

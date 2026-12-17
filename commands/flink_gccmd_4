@@ -1,0 +1,7 @@
+# 1. Capture JFR & GC stats for Vectorized Inline (Synthetic, THROUGHPUT mode)
+java --add-modules jdk.incubator.vector \
+     --add-opens java.base/java.nio=ALL-UNNAMED \
+     -XX:StartFlightRecording=filename=inline_gc.jfr,settings=profile \
+     -Xlog:gc*:file=inline_gc.log \
+     -cp target/benchmarks.jar \
+     org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline synthetic throughput

@@ -1,0 +1,7 @@
+# 1. Capture JFR & GC stats for Scalar (Synthetic, THROUGHPUT mode)
+java --add-modules jdk.incubator.vector \
+     --add-opens java.base/java.nio=ALL-UNNAMED \
+     -XX:StartFlightRecording=filename=scalar_gc.jfr,settings=profile \
+     -Xlog:gc*:file=scalar_gc.log \
+     -cp target/benchmarks.jar \
+     org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar synthetic throughput

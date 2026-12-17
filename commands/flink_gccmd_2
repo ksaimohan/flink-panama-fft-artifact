@@ -1,0 +1,7 @@
+# 1. Capture JFR & GC stats for Vectorized UDF (Synthetic, THROUGHPUT mode)
+java --add-modules jdk.incubator.vector \
+     --add-opens java.base/java.nio=ALL-UNNAMED \
+     -XX:StartFlightRecording=filename=udf_gc.jfr,settings=profile \
+     -Xlog:gc*:file=udf_gc.log \
+     -cp target/benchmarks.jar \
+     org.apache.flink.fft.pipeline.LocalFlinkFftDriver udf synthetic throughput

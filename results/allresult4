@@ -1,0 +1,251 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + KAFKA] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka5feeb588-83be-4bec-9872-9cba705a4a28.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-KAFKA Throughput: 15,060.24 frames/sec (Total frames processed: 50,000)
+📊 INLINE-KAFKA Throughput: 1,840.91 frames/sec (Total frames processed: 100,000)
+📊 INLINE-KAFKA Throughput: 1,427.50 frames/sec (Total frames processed: 150,000)
+📊 INLINE-KAFKA Throughput: 1,284.85 frames/sec (Total frames processed: 200,000)
+📊 INLINE-KAFKA Throughput: 1,212.01 frames/sec (Total frames processed: 250,000)
+📊 INLINE-KAFKA Throughput: 1,168.09 frames/sec (Total frames processed: 300,000)
+📊 INLINE-KAFKA Throughput: 1,137.89 frames/sec (Total frames processed: 350,000)
+📊 INLINE-KAFKA Throughput: 1,116.40 frames/sec (Total frames processed: 400,000)
+📊 INLINE-KAFKA Throughput: 1,100.54 frames/sec (Total frames processed: 450,000)
+📊 INLINE-KAFKA Throughput: 1,088.20 frames/sec (Total frames processed: 500,000)
+📊 INLINE-KAFKA Throughput: 1,078.34 frames/sec (Total frames processed: 550,000)
+📊 INLINE-KAFKA Throughput: 1,070.25 frames/sec (Total frames processed: 600,000)
+📊 INLINE-KAFKA Throughput: 1,063.46 frames/sec (Total frames processed: 650,000)
+📊 INLINE-KAFKA Throughput: 1,057.37 frames/sec (Total frames processed: 700,000)
+📊 INLINE-KAFKA Throughput: 1,052.32 frames/sec (Total frames processed: 750,000)
+📊 INLINE-KAFKA Throughput: 1,048.08 frames/sec (Total frames processed: 800,000)
+📊 INLINE-KAFKA Throughput: 1,044.33 frames/sec (Total frames processed: 850,000)
+📊 INLINE-KAFKA Throughput: 1,041.13 frames/sec (Total frames processed: 900,000)
+📊 INLINE-KAFKA Throughput: 1,038.23 frames/sec (Total frames processed: 950,000)
+📊 INLINE-KAFKA Throughput: 1,035.63 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + KAFKA] in VERIFY Mode (Limit: 2,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka2de65ac6-7afd-4998-ada5-d5aaf4288b6b.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+✨ [Verify INLINE-KAFKA Frame 1] Index 0: 0.0556, Index 1: 0.0479
+✨ [Verify INLINE-KAFKA Frame 2] Index 0: 0.0704, Index 1: -0.0128
+✨ [Verify INLINE-KAFKA Frame 3] Index 0: 0.0532, Index 1: 0.1755
+✨ [Verify INLINE-KAFKA Frame 4] Index 0: 0.0385, Index 1: -0.0075
+✨ [Verify INLINE-KAFKA Frame 5] Index 0: 0.0825, Index 1: 0.0064
+📊 INLINE-KAFKA Throughput: 1,286.21 frames/sec (Total frames processed: 50,000)
+📊 INLINE-KAFKA Throughput: 1,114.80 frames/sec (Total frames processed: 100,000)
+📊 INLINE-KAFKA Throughput: 1,068.64 frames/sec (Total frames processed: 150,000)
+📊 INLINE-KAFKA Throughput: 1,047.44 frames/sec (Total frames processed: 200,000)
+📊 INLINE-KAFKA Throughput: 1,034.82 frames/sec (Total frames processed: 250,000)
+📊 INLINE-KAFKA Throughput: 1,026.55 frames/sec (Total frames processed: 300,000)
+📊 INLINE-KAFKA Throughput: 1,020.02 frames/sec (Total frames processed: 350,000)
+📊 INLINE-KAFKA Throughput: 1,015.94 frames/sec (Total frames processed: 400,000)
+📊 INLINE-KAFKA Throughput: 1,012.74 frames/sec (Total frames processed: 450,000)
+📊 INLINE-KAFKA Throughput: 1,010.23 frames/sec (Total frames processed: 500,000)
+📊 INLINE-KAFKA Throughput: 1,008.07 frames/sec (Total frames processed: 550,000)
+📊 INLINE-KAFKA Throughput: 1,006.41 frames/sec (Total frames processed: 600,000)
+📊 INLINE-KAFKA Throughput: 1,004.87 frames/sec (Total frames processed: 650,000)
+📊 INLINE-KAFKA Throughput: 1,003.60 frames/sec (Total frames processed: 700,000)
+📊 INLINE-KAFKA Throughput: 1,002.54 frames/sec (Total frames processed: 750,000)
+📊 INLINE-KAFKA Throughput: 1,001.41 frames/sec (Total frames processed: 800,000)
+📊 INLINE-KAFKA Throughput: 1,000.57 frames/sec (Total frames processed: 850,000)
+📊 INLINE-KAFKA Throughput: 999.78 frames/sec (Total frames processed: 900,000)
+📊 INLINE-KAFKA Throughput: 999.13 frames/sec (Total frames processed: 950,000)
+📊 INLINE-KAFKA Throughput: 998.53 frames/sec (Total frames processed: 1,000,000)
+📊 INLINE-KAFKA Throughput: 998.03 frames/sec (Total frames processed: 1,050,000)
+📊 INLINE-KAFKA Throughput: 997.38 frames/sec (Total frames processed: 1,100,000)
+📊 INLINE-KAFKA Throughput: 996.97 frames/sec (Total frames processed: 1,150,000)
+📊 INLINE-KAFKA Throughput: 996.59 frames/sec (Total frames processed: 1,200,000)
+📊 INLINE-KAFKA Throughput: 996.27 frames/sec (Total frames processed: 1,250,000)
+📊 INLINE-KAFKA Throughput: 995.95 frames/sec (Total frames processed: 1,300,000)
+📊 INLINE-KAFKA Throughput: 995.66 frames/sec (Total frames processed: 1,350,000)
+📊 INLINE-KAFKA Throughput: 995.41 frames/sec (Total frames processed: 1,400,000)
+📊 INLINE-KAFKA Throughput: 995.06 frames/sec (Total frames processed: 1,450,000)
+📊 INLINE-KAFKA Throughput: 994.81 frames/sec (Total frames processed: 1,500,000)
+📊 INLINE-KAFKA Throughput: 994.56 frames/sec (Total frames processed: 1,550,000)
+📊 INLINE-KAFKA Throughput: 994.34 frames/sec (Total frames processed: 1,600,000)
+📊 INLINE-KAFKA Throughput: 994.14 frames/sec (Total frames processed: 1,650,000)
+📊 INLINE-KAFKA Throughput: 993.94 frames/sec (Total frames processed: 1,700,000)
+📊 INLINE-KAFKA Throughput: 993.64 frames/sec (Total frames processed: 1,750,000)
+📊 INLINE-KAFKA Throughput: 993.46 frames/sec (Total frames processed: 1,800,000)
+📊 INLINE-KAFKA Throughput: 993.29 frames/sec (Total frames processed: 1,850,000)
+📊 INLINE-KAFKA Throughput: 993.14 frames/sec (Total frames processed: 1,900,000)
+📊 INLINE-KAFKA Throughput: 992.99 frames/sec (Total frames processed: 1,950,000)
+📊 INLINE-KAFKA Throughput: 992.86 frames/sec (Total frames processed: 2,000,000)
+🏁 Target frame limit reached (2,000,000). Exiting process cleanly...
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + KAFKA] in PERF Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka38a489c1-2c8c-4580-b496-62fff2cfe2c8.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-KAFKA Throughput: 1,489.65 frames/sec (Total frames processed: 50,000)
+📊 INLINE-KAFKA Throughput: 1,183.75 frames/sec (Total frames processed: 100,000)
+📊 INLINE-KAFKA Throughput: 1,109.94 frames/sec (Total frames processed: 150,000)
+📊 INLINE-KAFKA Throughput: 1,076.38 frames/sec (Total frames processed: 200,000)
+📊 INLINE-KAFKA Throughput: 1,057.19 frames/sec (Total frames processed: 250,000)
+📊 INLINE-KAFKA Throughput: 1,044.83 frames/sec (Total frames processed: 300,000)
+📊 INLINE-KAFKA Throughput: 1,035.90 frames/sec (Total frames processed: 350,000)
+📊 INLINE-KAFKA Throughput: 1,028.87 frames/sec (Total frames processed: 400,000)
+📊 INLINE-KAFKA Throughput: 1,024.05 frames/sec (Total frames processed: 450,000)
+📊 INLINE-KAFKA Throughput: 1,020.20 frames/sec (Total frames processed: 500,000)
+📊 INLINE-KAFKA Throughput: 1,017.12 frames/sec (Total frames processed: 550,000)
+📊 INLINE-KAFKA Throughput: 1,014.57 frames/sec (Total frames processed: 600,000)
+📊 INLINE-KAFKA Throughput: 1,012.33 frames/sec (Total frames processed: 650,000)
+📊 INLINE-KAFKA Throughput: 1,010.20 frames/sec (Total frames processed: 700,000)
+📊 INLINE-KAFKA Throughput: 1,008.38 frames/sec (Total frames processed: 750,000)
+📊 INLINE-KAFKA Throughput: 1,007.08 frames/sec (Total frames processed: 800,000)
+📊 INLINE-KAFKA Throughput: 1,005.90 frames/sec (Total frames processed: 850,000)
+📊 INLINE-KAFKA Throughput: 1,004.61 frames/sec (Total frames processed: 900,000)
+📊 INLINE-KAFKA Throughput: 1,003.75 frames/sec (Total frames processed: 950,000)
+📊 INLINE-KAFKA Throughput: 1,002.92 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+
+ Performance counter stats for 'java --add-modules jdk.incubator.vector --add-opens java.base/java.nio=ALL-UNNAMED --enable-native-access=ALL-UNNAMED -cp target/benchmarks.jar org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline kafka perf':
+
+   261,685,951,598      instructions                                                          
+   206,555,198,817      cycles                                                                
+    61,836,795,955      L1-dcache-loads                                                       
+     2,891,221,484      L1-dcache-load-misses                                                 
+    49,513,417,758      branches                                                              
+     2,464,873,656      branch-misses                                                         
+
+     999.212312373 seconds time elapsed
+
+      48.883681000 seconds user
+       7.317296000 seconds sys
+:: initializing oneAPI environment ...
+   bash: BASH_VERSION = 5.3.9(1)-release
+   args: Using "$@" for setvars.sh arguments: 
+:: vtune -- latest
+:: oneAPI environment initialized ::
+ 
+vtune: Warning: To profile kernel modules during the session, make sure they are available in the /lib/modules/kernel_version/ location.
+vtune: Collection started. To stop the collection, either press CTRL-C or enter from another console window: vtune -r /path/to/flink-fft-benchmarks/vtune_flink_report12 -command stop.
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + KAFKA] in VTUNE Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkaf2a790e2-14e1-423e-884b-860e2ca2d80d.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-KAFKA Throughput: 2,548.68 frames/sec (Total frames processed: 50,000)
+📊 INLINE-KAFKA Throughput: 1,378.66 frames/sec (Total frames processed: 100,000)
+📊 INLINE-KAFKA Throughput: 1,198.89 frames/sec (Total frames processed: 150,000)
+📊 INLINE-KAFKA Throughput: 1,126.28 frames/sec (Total frames processed: 200,000)
+📊 INLINE-KAFKA Throughput: 1,086.76 frames/sec (Total frames processed: 250,000)
+📊 INLINE-KAFKA Throughput: 1,062.22 frames/sec (Total frames processed: 300,000)
+📊 INLINE-KAFKA Throughput: 1,045.20 frames/sec (Total frames processed: 350,000)
+📊 INLINE-KAFKA Throughput: 1,031.95 frames/sec (Total frames processed: 400,000)
+📊 INLINE-KAFKA Throughput: 1,022.69 frames/sec (Total frames processed: 450,000)
+📊 INLINE-KAFKA Throughput: 1,015.45 frames/sec (Total frames processed: 500,000)
+📊 INLINE-KAFKA Throughput: 1,009.59 frames/sec (Total frames processed: 550,000)
+📊 INLINE-KAFKA Throughput: 1,004.84 frames/sec (Total frames processed: 600,000)
+📊 INLINE-KAFKA Throughput: 1,000.85 frames/sec (Total frames processed: 650,000)
+📊 INLINE-KAFKA Throughput: 997.10 frames/sec (Total frames processed: 700,000)
+📊 INLINE-KAFKA Throughput: 994.20 frames/sec (Total frames processed: 750,000)
+📊 INLINE-KAFKA Throughput: 991.71 frames/sec (Total frames processed: 800,000)
+📊 INLINE-KAFKA Throughput: 989.53 frames/sec (Total frames processed: 850,000)
+📊 INLINE-KAFKA Throughput: 987.60 frames/sec (Total frames processed: 900,000)
+📊 INLINE-KAFKA Throughput: 985.88 frames/sec (Total frames processed: 950,000)
+📊 INLINE-KAFKA Throughput: 984.15 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+vtune: Collection stopped.
+vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_flink_report12'
+vtune: Executing actions 19 % Resolving information for `libamplxe_samplingmrte
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libzip.so'.
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
+vtune: Executing actions 19 % Resolving information for `libjava.so'           
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
+vtune: Executing actions 19 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 20 % Resolving information for `libjimage.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
+vtune: Executing actions 20 % Resolving information for `vmlinux'              
+vtune: Warning: Cannot locate file `i915.ko'.
+vtune: Executing actions 20 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate file `kvm.ko'.
+vtune: Executing actions 20 % Resolving information for `kvm'                  
+vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
+vtune: Warning: Cannot locate file `vmd.ko'.
+vtune: Executing actions 20 % Resolving information for `libverify.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
+vtune: Executing actions 21 % Resolving information for `libnio.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libnio.so'.
+vtune: Executing actions 21 % Resolving information for `libjvm.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
+vtune: Executing actions 21 % Resolving information for `[vdso]'               
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
+vtune: Executing actions 75 % Generating a report                              Elapsed Time: 1018.415s
+    CPU Time: 1.351s
+        Effective Time: 1.350s
+        Spin Time: 0.001s
+        Overhead Time: 0s
+    Instructions Retired: 110,375,000,000
+    Microarchitecture Usage: 23.7% of Pipeline Slots
+     | You code efficiency on this platform is too low.
+     | 
+     | Possible cause: memory stalls, instruction starvation, branch
+     | misprediction or long latency instructions.
+     | 
+     | Next steps: Run Microarchitecture Exploration analysis to identify the
+     | cause of the low microarchitecture usage efficiency.
+     |
+        CPI Rate: 0.102
+    Total Thread Count: 100
+    Paused Time: 0s
+
+Top Hotspots
+Function                            Module                CPU Time  % of CPU Time(%)
+----------------------------------  --------------------  --------  ----------------
+Interpreter                         [Dynamic code]          0.102s              7.6%
+IndexSetIterator::advance_and_next  libjvm.so               0.034s              2.5%
+PhaseChaitin::Split                 libjvm.so               0.032s              2.4%
+__tls_get_addr                      ld-linux-x86-64.so.2    0.017s              1.3%
+PhaseLive::compute                  libjvm.so               0.016s              1.2%
+[Others]                            N/A                     1.150s             85.1%
+Effective CPU Utilization: 0.0%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.001 out of 4
+Collection and Platform Info
+    Application Command Line: java "--add-modules" "jdk.incubator.vector" "--add-opens" "java.base/java.nio=ALL-UNNAMED" "--enable-native-access=ALL-UNNAMED" "-cp" "target/benchmarks.jar" "org.apache.flink.fft.pipeline.LocalFlinkFftDriver" "inline" "kafka" "vtune" 
+    Operating System: 7.0.0-38-generic DISTRIB_ID=Ubuntu DISTRIB_RELEASE=26.04 DISTRIB_CODENAME=resolute DISTRIB_DESCRIPTION="Ubuntu 26.04.1 LTS"
+    Computer Name: anon-linux-host
+    Result Size: 309.0 MB 
+    Collection start time: 18:59:00 08/10/2026 UTC
+    Collection stop time: 19:15:58 08/10/2026 UTC
+    Collector Type: Driverless Perf system-wide sampling
+    CPU
+        Name: Intel(R) microarchitecture code named Tigerlake
+        Frequency: 2.496 GHz
+        Logical CPU Count: 4
+        Cache Allocation Technology
+            Level 2 capability: available
+            Level 3 capability: not detected
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % done                                            

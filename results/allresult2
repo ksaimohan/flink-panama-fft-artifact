@@ -1,0 +1,253 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [UDF + KAFKA] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka67b07d9c-719a-4ff2-8892-4aac9aaea18d.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 UDF-KAFKA Throughput: 28,604.12 frames/sec (Total frames processed: 50,000)
+📊 UDF-KAFKA Throughput: 2,301.13 frames/sec (Total frames processed: 100,000)
+📊 UDF-KAFKA Throughput: 1,585.12 frames/sec (Total frames processed: 150,000)
+📊 UDF-KAFKA Throughput: 1,376.39 frames/sec (Total frames processed: 200,000)
+📊 UDF-KAFKA Throughput: 1,275.58 frames/sec (Total frames processed: 250,000)
+📊 UDF-KAFKA Throughput: 1,216.90 frames/sec (Total frames processed: 300,000)
+📊 UDF-KAFKA Throughput: 1,178.04 frames/sec (Total frames processed: 350,000)
+📊 UDF-KAFKA Throughput: 1,149.85 frames/sec (Total frames processed: 400,000)
+📊 UDF-KAFKA Throughput: 1,129.42 frames/sec (Total frames processed: 450,000)
+📊 UDF-KAFKA Throughput: 1,113.51 frames/sec (Total frames processed: 500,000)
+📊 UDF-KAFKA Throughput: 1,100.76 frames/sec (Total frames processed: 550,000)
+📊 UDF-KAFKA Throughput: 1,090.37 frames/sec (Total frames processed: 600,000)
+📊 UDF-KAFKA Throughput: 1,081.87 frames/sec (Total frames processed: 650,000)
+📊 UDF-KAFKA Throughput: 1,074.04 frames/sec (Total frames processed: 700,000)
+📊 UDF-KAFKA Throughput: 1,067.91 frames/sec (Total frames processed: 750,000)
+📊 UDF-KAFKA Throughput: 1,062.63 frames/sec (Total frames processed: 800,000)
+📊 UDF-KAFKA Throughput: 1,058.09 frames/sec (Total frames processed: 850,000)
+📊 UDF-KAFKA Throughput: 1,054.06 frames/sec (Total frames processed: 900,000)
+📊 UDF-KAFKA Throughput: 1,050.48 frames/sec (Total frames processed: 950,000)
+📊 UDF-KAFKA Throughput: 1,046.80 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [UDF + KAFKA] in VERIFY Mode (Limit: 2,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka628cc76f-5ae2-46f4-9e2b-17886943e17b.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+✨ [Verify UDF Frame 1] Index 0: 0.0556, Index 1: 0.0479
+✨ [Verify UDF Frame 2] Index 0: 0.0704, Index 1: -0.0128
+✨ [Verify UDF Frame 3] Index 0: 0.0532, Index 1: 0.1755
+✨ [Verify UDF Frame 4] Index 0: 0.0385, Index 1: -0.0075
+✨ [Verify UDF Frame 5] Index 0: 0.0825, Index 1: 0.0064
+📊 UDF-KAFKA Throughput: 31,786.40 frames/sec (Total frames processed: 50,000)
+📊 UDF-KAFKA Throughput: 36,778.23 frames/sec (Total frames processed: 100,000)
+📊 UDF-KAFKA Throughput: 38,981.29 frames/sec (Total frames processed: 150,000)
+📊 UDF-KAFKA Throughput: 40,691.76 frames/sec (Total frames processed: 200,000)
+📊 UDF-KAFKA Throughput: 41,939.27 frames/sec (Total frames processed: 250,000)
+📊 UDF-KAFKA Throughput: 9,745.32 frames/sec (Total frames processed: 300,000)
+📊 UDF-KAFKA Throughput: 4,286.75 frames/sec (Total frames processed: 350,000)
+📊 UDF-KAFKA Throughput: 3,023.18 frames/sec (Total frames processed: 400,000)
+📊 UDF-KAFKA Throughput: 2,459.58 frames/sec (Total frames processed: 450,000)
+📊 UDF-KAFKA Throughput: 2,140.48 frames/sec (Total frames processed: 500,000)
+📊 UDF-KAFKA Throughput: 1,931.03 frames/sec (Total frames processed: 550,000)
+📊 UDF-KAFKA Throughput: 1,788.41 frames/sec (Total frames processed: 600,000)
+📊 UDF-KAFKA Throughput: 1,683.71 frames/sec (Total frames processed: 650,000)
+📊 UDF-KAFKA Throughput: 1,603.20 frames/sec (Total frames processed: 700,000)
+📊 UDF-KAFKA Throughput: 1,539.41 frames/sec (Total frames processed: 750,000)
+📊 UDF-KAFKA Throughput: 1,487.56 frames/sec (Total frames processed: 800,000)
+📊 UDF-KAFKA Throughput: 1,444.06 frames/sec (Total frames processed: 850,000)
+📊 UDF-KAFKA Throughput: 1,407.46 frames/sec (Total frames processed: 900,000)
+📊 UDF-KAFKA Throughput: 1,376.17 frames/sec (Total frames processed: 950,000)
+📊 UDF-KAFKA Throughput: 1,349.75 frames/sec (Total frames processed: 1,000,000)
+📊 UDF-KAFKA Throughput: 1,326.69 frames/sec (Total frames processed: 1,050,000)
+📊 UDF-KAFKA Throughput: 1,306.39 frames/sec (Total frames processed: 1,100,000)
+📊 UDF-KAFKA Throughput: 1,288.44 frames/sec (Total frames processed: 1,150,000)
+📊 UDF-KAFKA Throughput: 1,272.44 frames/sec (Total frames processed: 1,200,000)
+📊 UDF-KAFKA Throughput: 1,257.75 frames/sec (Total frames processed: 1,250,000)
+📊 UDF-KAFKA Throughput: 1,244.73 frames/sec (Total frames processed: 1,300,000)
+📊 UDF-KAFKA Throughput: 1,232.95 frames/sec (Total frames processed: 1,350,000)
+📊 UDF-KAFKA Throughput: 1,222.17 frames/sec (Total frames processed: 1,400,000)
+📊 UDF-KAFKA Throughput: 1,212.31 frames/sec (Total frames processed: 1,450,000)
+📊 UDF-KAFKA Throughput: 1,203.26 frames/sec (Total frames processed: 1,500,000)
+📊 UDF-KAFKA Throughput: 1,194.92 frames/sec (Total frames processed: 1,550,000)
+📊 UDF-KAFKA Throughput: 1,187.18 frames/sec (Total frames processed: 1,600,000)
+📊 UDF-KAFKA Throughput: 1,180.00 frames/sec (Total frames processed: 1,650,000)
+📊 UDF-KAFKA Throughput: 1,173.32 frames/sec (Total frames processed: 1,700,000)
+📊 UDF-KAFKA Throughput: 1,166.97 frames/sec (Total frames processed: 1,750,000)
+📊 UDF-KAFKA Throughput: 1,161.12 frames/sec (Total frames processed: 1,800,000)
+📊 UDF-KAFKA Throughput: 1,155.66 frames/sec (Total frames processed: 1,850,000)
+📊 UDF-KAFKA Throughput: 1,150.52 frames/sec (Total frames processed: 1,900,000)
+📊 UDF-KAFKA Throughput: 1,145.67 frames/sec (Total frames processed: 1,950,000)
+📊 UDF-KAFKA Throughput: 1,141.10 frames/sec (Total frames processed: 2,000,000)
+🏁 Target frame threshold reached (2,000,000). Exiting process cleanly...
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [UDF + KAFKA] in PERF Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkaea63bc02-40f9-4138-916d-249507bfff72.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 UDF-KAFKA Throughput: 30,618.49 frames/sec (Total frames processed: 50,000)
+📊 UDF-KAFKA Throughput: 35,932.45 frames/sec (Total frames processed: 100,000)
+📊 UDF-KAFKA Throughput: 5,676.01 frames/sec (Total frames processed: 150,000)
+📊 UDF-KAFKA Throughput: 2,577.95 frames/sec (Total frames processed: 200,000)
+📊 UDF-KAFKA Throughput: 1,949.88 frames/sec (Total frames processed: 250,000)
+📊 UDF-KAFKA Throughput: 1,677.94 frames/sec (Total frames processed: 300,000)
+📊 UDF-KAFKA Throughput: 1,525.93 frames/sec (Total frames processed: 350,000)
+📊 UDF-KAFKA Throughput: 1,428.76 frames/sec (Total frames processed: 400,000)
+📊 UDF-KAFKA Throughput: 1,359.75 frames/sec (Total frames processed: 450,000)
+📊 UDF-KAFKA Throughput: 1,310.28 frames/sec (Total frames processed: 500,000)
+📊 UDF-KAFKA Throughput: 1,272.63 frames/sec (Total frames processed: 550,000)
+📊 UDF-KAFKA Throughput: 1,242.88 frames/sec (Total frames processed: 600,000)
+📊 UDF-KAFKA Throughput: 1,218.77 frames/sec (Total frames processed: 650,000)
+📊 UDF-KAFKA Throughput: 1,198.84 frames/sec (Total frames processed: 700,000)
+📊 UDF-KAFKA Throughput: 1,181.95 frames/sec (Total frames processed: 750,000)
+📊 UDF-KAFKA Throughput: 1,167.35 frames/sec (Total frames processed: 800,000)
+📊 UDF-KAFKA Throughput: 1,155.19 frames/sec (Total frames processed: 850,000)
+📊 UDF-KAFKA Throughput: 1,144.52 frames/sec (Total frames processed: 900,000)
+📊 UDF-KAFKA Throughput: 1,135.10 frames/sec (Total frames processed: 950,000)
+📊 UDF-KAFKA Throughput: 1,126.75 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+
+ Performance counter stats for 'java --add-modules jdk.incubator.vector --add-opens java.base/java.nio=ALL-UNNAMED --enable-native-access=ALL-UNNAMED -cp target/benchmarks.jar org.apache.flink.fft.pipeline.LocalFlinkFftDriver udf kafka perf':
+
+   254,333,804,105      instructions                                                          
+   189,504,850,154      cycles                                                                
+    58,020,871,919      L1-dcache-loads                                                       
+     2,640,897,860      L1-dcache-load-misses                                                 
+    46,647,203,823      branches                                                              
+     2,330,732,567      branch-misses                                                         
+
+     889.615040072 seconds time elapsed
+
+      44.742781000 seconds user
+       5.904460000 seconds sys
+:: initializing oneAPI environment ...
+   bash: BASH_VERSION = 5.3.9(1)-release
+   args: Using "$@" for setvars.sh arguments: 
+:: vtune -- latest
+:: oneAPI environment initialized ::
+ 
+vtune: Warning: To profile kernel modules during the session, make sure they are available in the /lib/modules/kernel_version/ location.
+vtune: Collection started. To stop the collection, either press CTRL-C or enter from another console window: vtune -r /path/to/flink-fft-benchmarks/vtune_flink_report11 -command stop.
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [UDF + KAFKA] in VTUNE Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkab114a018-a91b-40c0-afaa-64d87a1e1a29.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 UDF-KAFKA Throughput: 29,638.41 frames/sec (Total frames processed: 50,000)
+📊 UDF-KAFKA Throughput: 35,323.21 frames/sec (Total frames processed: 100,000)
+📊 UDF-KAFKA Throughput: 3,560.66 frames/sec (Total frames processed: 150,000)
+📊 UDF-KAFKA Throughput: 2,106.75 frames/sec (Total frames processed: 200,000)
+📊 UDF-KAFKA Throughput: 1,695.31 frames/sec (Total frames processed: 250,000)
+📊 UDF-KAFKA Throughput: 1,500.47 frames/sec (Total frames processed: 300,000)
+📊 UDF-KAFKA Throughput: 1,386.57 frames/sec (Total frames processed: 350,000)
+📊 UDF-KAFKA Throughput: 1,312.11 frames/sec (Total frames processed: 400,000)
+📊 UDF-KAFKA Throughput: 1,259.50 frames/sec (Total frames processed: 450,000)
+📊 UDF-KAFKA Throughput: 1,219.89 frames/sec (Total frames processed: 500,000)
+📊 UDF-KAFKA Throughput: 1,189.76 frames/sec (Total frames processed: 550,000)
+📊 UDF-KAFKA Throughput: 1,165.73 frames/sec (Total frames processed: 600,000)
+📊 UDF-KAFKA Throughput: 1,146.12 frames/sec (Total frames processed: 650,000)
+📊 UDF-KAFKA Throughput: 1,129.85 frames/sec (Total frames processed: 700,000)
+📊 UDF-KAFKA Throughput: 1,116.27 frames/sec (Total frames processed: 750,000)
+📊 UDF-KAFKA Throughput: 1,104.60 frames/sec (Total frames processed: 800,000)
+📊 UDF-KAFKA Throughput: 1,094.52 frames/sec (Total frames processed: 850,000)
+📊 UDF-KAFKA Throughput: 1,085.69 frames/sec (Total frames processed: 900,000)
+📊 UDF-KAFKA Throughput: 1,077.81 frames/sec (Total frames processed: 950,000)
+📊 UDF-KAFKA Throughput: 1,070.86 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+vtune: Collection stopped.
+vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_flink_report11'
+vtune: Executing actions 19 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libzip.so'.
+vtune: Executing actions 19 % Resolving information for `libjava.so'           
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
+vtune: Executing actions 19 % Resolving information for `libjimage.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
+vtune: Executing actions 19 % Resolving information for `libjli.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjli.so'.
+vtune: Executing actions 20 % Resolving information for `libjli.so'            
+vtune: Warning: Cannot locate file `i915.ko'.
+vtune: Executing actions 20 % Resolving information for `libverify.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
+vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
+vtune: Executing actions 20 % Resolving information for `libnio.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libnio.so'.
+vtune: Executing actions 20 % Resolving information for `libjvm.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
+vtune: Executing actions 20 % Resolving information for `libz.so.1.3.1'        
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
+vtune: Warning: Cannot locate file `lp.ko'.
+vtune: Executing actions 21 % Resolving information for `libamplxe_samplingmrte
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
+vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 22 % Resolving information for dangling locations     
+vtune: Warning: Cannot locate file `kvm.ko'.
+vtune: Executing actions 75 % Generating a report                              Elapsed Time: 936.053s
+    CPU Time: 3.399s
+        Effective Time: 3.397s
+        Spin Time: 0.002s
+        Overhead Time: 0s
+    Instructions Retired: 199,590,000,000
+    Microarchitecture Usage: 24.3% of Pipeline Slots
+     | You code efficiency on this platform is too low.
+     | 
+     | Possible cause: memory stalls, instruction starvation, branch
+     | misprediction or long latency instructions.
+     | 
+     | Next steps: Run Microarchitecture Exploration analysis to identify the
+     | cause of the low microarchitecture usage efficiency.
+     |
+        CPI Rate: 0.022
+    Total Thread Count: 93
+    Paused Time: 0s
+
+Top Hotspots
+Function                                      Module          CPU Time  % of CPU Time(%)
+--------------------------------------------  --------------  --------  ----------------
+Interpreter                                   [Dynamic code]    0.331s              9.7%
+func@0x34f0                                   libz.so.1.3.1     0.203s              6.0%
+SymbolTable::do_lookup                        libjvm.so         0.072s              2.1%
+InstanceKlass::find_method_index.constprop.1  libjvm.so         0.044s              1.3%
+IndexSetIterator::advance_and_next            libjvm.so         0.034s              1.0%
+[Others]                                      N/A               2.715s             79.9%
+Effective CPU Utilization: 0.1%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.004 out of 4
+Collection and Platform Info
+    Application Command Line: java "--add-modules" "jdk.incubator.vector" "--add-opens" "java.base/java.nio=ALL-UNNAMED" "--enable-native-access=ALL-UNNAMED" "-cp" "target/benchmarks.jar" "org.apache.flink.fft.pipeline.LocalFlinkFftDriver" "udf" "kafka" "vtune" 
+    Operating System: 7.0.0-38-generic DISTRIB_ID=Ubuntu DISTRIB_RELEASE=26.04 DISTRIB_CODENAME=resolute DISTRIB_DESCRIPTION="Ubuntu 26.04.1 LTS"
+    Computer Name: anon-linux-host
+    Result Size: 305.5 MB 
+    Collection start time: 17:09:21 08/10/2026 UTC
+    Collection stop time: 17:24:57 08/10/2026 UTC
+    Collector Type: Driverless Perf system-wide sampling
+    CPU
+        Name: Intel(R) microarchitecture code named Tigerlake
+        Frequency: 2.496 GHz
+        Logical CPU Count: 4
+        Cache Allocation Technology
+            Level 2 capability: available
+            Level 3 capability: not detected
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % done                                            

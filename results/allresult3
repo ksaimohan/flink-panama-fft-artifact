@@ -1,0 +1,254 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + SYNTHETIC] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka7c26dfdb-a55b-41fa-bee1-9d4d01d8abe9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-SYNTHETIC Throughput: 53,648.07 frames/sec (Total frames processed: 50,000)
+📊 INLINE-SYNTHETIC Throughput: 64,308.68 frames/sec (Total frames processed: 100,000)
+📊 INLINE-SYNTHETIC Throughput: 68,933.82 frames/sec (Total frames processed: 150,000)
+📊 INLINE-SYNTHETIC Throughput: 71,761.75 frames/sec (Total frames processed: 200,000)
+📊 INLINE-SYNTHETIC Throughput: 73,551.04 frames/sec (Total frames processed: 250,000)
+📊 INLINE-SYNTHETIC Throughput: 74,868.98 frames/sec (Total frames processed: 300,000)
+📊 INLINE-SYNTHETIC Throughput: 75,806.80 frames/sec (Total frames processed: 350,000)
+📊 INLINE-SYNTHETIC Throughput: 76,525.73 frames/sec (Total frames processed: 400,000)
+📊 INLINE-SYNTHETIC Throughput: 77,094.40 frames/sec (Total frames processed: 450,000)
+📊 INLINE-SYNTHETIC Throughput: 77,555.45 frames/sec (Total frames processed: 500,000)
+📊 INLINE-SYNTHETIC Throughput: 77,981.00 frames/sec (Total frames processed: 550,000)
+📊 INLINE-SYNTHETIC Throughput: 78,288.10 frames/sec (Total frames processed: 600,000)
+📊 INLINE-SYNTHETIC Throughput: 78,578.34 frames/sec (Total frames processed: 650,000)
+📊 INLINE-SYNTHETIC Throughput: 78,802.21 frames/sec (Total frames processed: 700,000)
+📊 INLINE-SYNTHETIC Throughput: 79,013.91 frames/sec (Total frames processed: 750,000)
+📊 INLINE-SYNTHETIC Throughput: 79,192.24 frames/sec (Total frames processed: 800,000)
+📊 INLINE-SYNTHETIC Throughput: 79,342.85 frames/sec (Total frames processed: 850,000)
+📊 INLINE-SYNTHETIC Throughput: 79,477.22 frames/sec (Total frames processed: 900,000)
+📊 INLINE-SYNTHETIC Throughput: 79,591.15 frames/sec (Total frames processed: 950,000)
+📊 INLINE-SYNTHETIC Throughput: 79,706.68 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + SYNTHETIC] in VERIFY Mode (Limit: 2,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka083255d1-46bf-40c0-ac24-11008b233463.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+✨ [Verify INLINE-SYNTH Frame 1] Index 0: 524800.0000, Index 1: -512.0000
+✨ [Verify INLINE-SYNTH Frame 2] Index 0: 524800.0000, Index 1: -512.0000
+✨ [Verify INLINE-SYNTH Frame 3] Index 0: 524800.0000, Index 1: -512.0000
+✨ [Verify INLINE-SYNTH Frame 4] Index 0: 524800.0000, Index 1: -512.0000
+✨ [Verify INLINE-SYNTH Frame 5] Index 0: 524800.0000, Index 1: -512.0000
+📊 INLINE-SYNTHETIC Throughput: 75,757.58 frames/sec (Total frames processed: 50,000)
+📊 INLINE-SYNTHETIC Throughput: 98,522.17 frames/sec (Total frames processed: 100,000)
+📊 INLINE-SYNTHETIC Throughput: 114,678.90 frames/sec (Total frames processed: 150,000)
+📊 INLINE-SYNTHETIC Throughput: 124,069.48 frames/sec (Total frames processed: 200,000)
+📊 INLINE-SYNTHETIC Throughput: 131,440.59 frames/sec (Total frames processed: 250,000)
+📊 INLINE-SYNTHETIC Throughput: 136,861.31 frames/sec (Total frames processed: 300,000)
+📊 INLINE-SYNTHETIC Throughput: 141,015.31 frames/sec (Total frames processed: 350,000)
+📊 INLINE-SYNTHETIC Throughput: 144,248.11 frames/sec (Total frames processed: 400,000)
+📊 INLINE-SYNTHETIC Throughput: 146,962.77 frames/sec (Total frames processed: 450,000)
+📊 INLINE-SYNTHETIC Throughput: 149,075.73 frames/sec (Total frames processed: 500,000)
+📊 INLINE-SYNTHETIC Throughput: 150,933.04 frames/sec (Total frames processed: 550,000)
+📊 INLINE-SYNTHETIC Throughput: 152,439.02 frames/sec (Total frames processed: 600,000)
+📊 INLINE-SYNTHETIC Throughput: 153,846.15 frames/sec (Total frames processed: 650,000)
+📊 INLINE-SYNTHETIC Throughput: 155,004.43 frames/sec (Total frames processed: 700,000)
+📊 INLINE-SYNTHETIC Throughput: 156,054.93 frames/sec (Total frames processed: 750,000)
+📊 INLINE-SYNTHETIC Throughput: 156,985.87 frames/sec (Total frames processed: 800,000)
+📊 INLINE-SYNTHETIC Throughput: 157,845.87 frames/sec (Total frames processed: 850,000)
+📊 INLINE-SYNTHETIC Throughput: 158,534.44 frames/sec (Total frames processed: 900,000)
+📊 INLINE-SYNTHETIC Throughput: 159,182.31 frames/sec (Total frames processed: 950,000)
+📊 INLINE-SYNTHETIC Throughput: 159,744.41 frames/sec (Total frames processed: 1,000,000)
+📊 INLINE-SYNTHETIC Throughput: 160,207.51 frames/sec (Total frames processed: 1,050,000)
+📊 INLINE-SYNTHETIC Throughput: 160,701.24 frames/sec (Total frames processed: 1,100,000)
+📊 INLINE-SYNTHETIC Throughput: 161,132.13 frames/sec (Total frames processed: 1,150,000)
+📊 INLINE-SYNTHETIC Throughput: 161,594.40 frames/sec (Total frames processed: 1,200,000)
+📊 INLINE-SYNTHETIC Throughput: 161,959.06 frames/sec (Total frames processed: 1,250,000)
+📊 INLINE-SYNTHETIC Throughput: 162,337.66 frames/sec (Total frames processed: 1,300,000)
+📊 INLINE-SYNTHETIC Throughput: 162,689.80 frames/sec (Total frames processed: 1,350,000)
+📊 INLINE-SYNTHETIC Throughput: 163,018.16 frames/sec (Total frames processed: 1,400,000)
+📊 INLINE-SYNTHETIC Throughput: 163,325.07 frames/sec (Total frames processed: 1,450,000)
+📊 INLINE-SYNTHETIC Throughput: 163,594.72 frames/sec (Total frames processed: 1,500,000)
+📊 INLINE-SYNTHETIC Throughput: 163,865.10 frames/sec (Total frames processed: 1,550,000)
+📊 INLINE-SYNTHETIC Throughput: 164,068.91 frames/sec (Total frames processed: 1,600,000)
+📊 INLINE-SYNTHETIC Throughput: 164,228.13 frames/sec (Total frames processed: 1,650,000)
+📊 INLINE-SYNTHETIC Throughput: 164,425.96 frames/sec (Total frames processed: 1,700,000)
+📊 INLINE-SYNTHETIC Throughput: 164,628.41 frames/sec (Total frames processed: 1,750,000)
+📊 INLINE-SYNTHETIC Throughput: 164,820.07 frames/sec (Total frames processed: 1,800,000)
+📊 INLINE-SYNTHETIC Throughput: 165,001.78 frames/sec (Total frames processed: 1,850,000)
+📊 INLINE-SYNTHETIC Throughput: 165,174.30 frames/sec (Total frames processed: 1,900,000)
+📊 INLINE-SYNTHETIC Throughput: 165,310.27 frames/sec (Total frames processed: 1,950,000)
+📊 INLINE-SYNTHETIC Throughput: 165,453.34 frames/sec (Total frames processed: 2,000,000)
+🏁 Target frame limit reached (2,000,000). Exiting process cleanly...
+
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + SYNTHETIC] in PERF Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka357fdd40-bd72-4c38-97b8-e14ce4171fe1.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-SYNTHETIC Throughput: 57,870.37 frames/sec (Total frames processed: 50,000)
+📊 INLINE-SYNTHETIC Throughput: 66,401.06 frames/sec (Total frames processed: 100,000)
+📊 INLINE-SYNTHETIC Throughput: 70,224.72 frames/sec (Total frames processed: 150,000)
+📊 INLINE-SYNTHETIC Throughput: 72,463.77 frames/sec (Total frames processed: 200,000)
+📊 INLINE-SYNTHETIC Throughput: 73,789.85 frames/sec (Total frames processed: 250,000)
+📊 INLINE-SYNTHETIC Throughput: 74,775.67 frames/sec (Total frames processed: 300,000)
+📊 INLINE-SYNTHETIC Throughput: 75,512.41 frames/sec (Total frames processed: 350,000)
+📊 INLINE-SYNTHETIC Throughput: 76,060.09 frames/sec (Total frames processed: 400,000)
+📊 INLINE-SYNTHETIC Throughput: 76,530.61 frames/sec (Total frames processed: 450,000)
+📊 INLINE-SYNTHETIC Throughput: 76,899.42 frames/sec (Total frames processed: 500,000)
+📊 INLINE-SYNTHETIC Throughput: 77,182.15 frames/sec (Total frames processed: 550,000)
+📊 INLINE-SYNTHETIC Throughput: 77,399.38 frames/sec (Total frames processed: 600,000)
+📊 INLINE-SYNTHETIC Throughput: 77,621.21 frames/sec (Total frames processed: 650,000)
+📊 INLINE-SYNTHETIC Throughput: 77,812.36 frames/sec (Total frames processed: 700,000)
+📊 INLINE-SYNTHETIC Throughput: 77,962.58 frames/sec (Total frames processed: 750,000)
+📊 INLINE-SYNTHETIC Throughput: 78,079.25 frames/sec (Total frames processed: 800,000)
+📊 INLINE-SYNTHETIC Throughput: 78,204.07 frames/sec (Total frames processed: 850,000)
+📊 INLINE-SYNTHETIC Throughput: 78,328.98 frames/sec (Total frames processed: 900,000)
+📊 INLINE-SYNTHETIC Throughput: 78,428.14 frames/sec (Total frames processed: 950,000)
+📊 INLINE-SYNTHETIC Throughput: 78,505.26 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+
+ Performance counter stats for 'java --add-modules jdk.incubator.vector --add-opens java.base/java.nio=ALL-UNNAMED --enable-native-access=ALL-UNNAMED -cp target/benchmarks.jar org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline synthetic perf':
+
+   203,050,291,271      instructions                                                          
+   106,092,004,825      cycles                                                                
+    54,821,557,806      L1-dcache-loads                                                       
+     1,123,793,450      L1-dcache-load-misses                                                 
+    33,510,596,298      branches                                                              
+       236,653,276      branch-misses                                                         
+
+      14.704596449 seconds time elapsed
+
+      24.291445000 seconds user
+       0.741448000 seconds sys
+:: initializing oneAPI environment ...
+   bash: BASH_VERSION = 5.3.9(1)-release
+   args: Using "$@" for setvars.sh arguments: 
+:: vtune -- latest
+:: oneAPI environment initialized ::
+ 
+vtune: Warning: To profile kernel modules during the session, make sure they are available in the /lib/modules/kernel_version/ location.
+vtune: Collection started. To stop the collection, either press CTRL-C or enter from another console window: vtune -r /path/to/flink-fft-benchmarks/vtune_flink_report10 -command stop.
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [INLINE + SYNTHETIC] in VTUNE Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka0c162807-e265-44c4-93cd-d484a4e0ca1d.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 INLINE-SYNTHETIC Throughput: 50,556.12 frames/sec (Total frames processed: 50,000)
+📊 INLINE-SYNTHETIC Throughput: 60,938.45 frames/sec (Total frames processed: 100,000)
+📊 INLINE-SYNTHETIC Throughput: 65,502.18 frames/sec (Total frames processed: 150,000)
+📊 INLINE-SYNTHETIC Throughput: 68,143.10 frames/sec (Total frames processed: 200,000)
+📊 INLINE-SYNTHETIC Throughput: 69,871.44 frames/sec (Total frames processed: 250,000)
+📊 INLINE-SYNTHETIC Throughput: 71,073.21 frames/sec (Total frames processed: 300,000)
+📊 INLINE-SYNTHETIC Throughput: 71,957.24 frames/sec (Total frames processed: 350,000)
+📊 INLINE-SYNTHETIC Throughput: 72,582.11 frames/sec (Total frames processed: 400,000)
+📊 INLINE-SYNTHETIC Throughput: 73,123.17 frames/sec (Total frames processed: 450,000)
+📊 INLINE-SYNTHETIC Throughput: 73,561.87 frames/sec (Total frames processed: 500,000)
+📊 INLINE-SYNTHETIC Throughput: 73,934.67 frames/sec (Total frames processed: 550,000)
+📊 INLINE-SYNTHETIC Throughput: 74,229.87 frames/sec (Total frames processed: 600,000)
+📊 INLINE-SYNTHETIC Throughput: 74,490.03 frames/sec (Total frames processed: 650,000)
+📊 INLINE-SYNTHETIC Throughput: 74,706.51 frames/sec (Total frames processed: 700,000)
+📊 INLINE-SYNTHETIC Throughput: 74,895.15 frames/sec (Total frames processed: 750,000)
+📊 INLINE-SYNTHETIC Throughput: 75,060.99 frames/sec (Total frames processed: 800,000)
+📊 INLINE-SYNTHETIC Throughput: 75,214.58 frames/sec (Total frames processed: 850,000)
+📊 INLINE-SYNTHETIC Throughput: 75,351.64 frames/sec (Total frames processed: 900,000)
+📊 INLINE-SYNTHETIC Throughput: 75,462.71 frames/sec (Total frames processed: 950,000)
+📊 INLINE-SYNTHETIC Throughput: 75,551.53 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame limit reached (1,000,000). Exiting process cleanly...
+vtune: Collection stopped.
+vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_flink_report10'
+vtune: Executing actions 19 % Resolving information for `libnio.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libnio.so'.
+vtune: Executing actions 19 % Resolving information for `libzip.so'            
+vtune: Warning: Cannot locate file `vmd.ko'.
+vtune: Executing actions 19 % Resolving information for `vmd'                  
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libzip.so'.
+vtune: Executing actions 19 % Resolving information for `libverify.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
+vtune: Executing actions 20 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 20 % Resolving information for `libjimage.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
+vtune: Executing actions 20 % Resolving information for `vmlinux'              
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
+vtune: Executing actions 20 % Resolving information for `libjli.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjli.so'.
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
+vtune: Warning: Cannot locate file `i915.ko'.
+vtune: Executing actions 21 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
+vtune: Executing actions 21 % Resolving information for `[Compiled Java code]' 
+vtune: Warning: Cannot locate file `nvme.ko'.
+vtune: Executing actions 21 % Resolving information for `libz.so.1.3.1'        
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
+vtune: Warning: Cannot locate file `kvm.ko'.
+vtune: Executing actions 75 % Generating a report                              Elapsed Time: 15.317s
+    CPU Time: 2.940s
+        Effective Time: 2.939s
+        Spin Time: 0.001s
+        Overhead Time: 0s
+    Instructions Retired: 204,430,000,000
+    Microarchitecture Usage: 37.9% of Pipeline Slots
+     | You code efficiency on this platform is too low.
+     | 
+     | Possible cause: memory stalls, instruction starvation, branch
+     | misprediction or long latency instructions.
+     | 
+     | Next steps: Run Microarchitecture Exploration analysis to identify the
+     | cause of the low microarchitecture usage efficiency.
+     |
+        CPI Rate: 0.016
+    Total Thread Count: 93
+    Paused Time: 0s
+
+Top Hotspots
+Function                                                                                       Module                CPU Time  % of CPU Time(%)
+---------------------------------------------------------------------------------------------  --------------------  --------  ----------------
+org::apache::flink::fft::pipeline::LocalFlinkFftDriver$ProfilingAudioSource::run               [Compiled Java code]    0.651s             22.1%
+Interpreter                                                                                    [Dynamic code]          0.141s              4.8%
+org::apache::flink::fft::vector::VectorizedCooleyTukeyDIF::transform                           [Compiled Java code]    0.139s              4.7%
+org::apache::flink::streaming::api::operators::StreamSourceContexts$WatermarkContext::collect  [Compiled Java code]    0.068s              2.3%
+func@0x34f0                                                                                    libz.so.1.3.1           0.068s              2.3%
+[Others]                                                                                       N/A                     1.872s             63.7%
+Effective CPU Utilization: 4.8%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.192 out of 4
+Collection and Platform Info
+    Application Command Line: java "--add-modules" "jdk.incubator.vector" "--add-opens" "java.base/java.nio=ALL-UNNAMED" "--enable-native-access=ALL-UNNAMED" "-cp" "target/benchmarks.jar" "org.apache.flink.fft.pipeline.LocalFlinkFftDriver" "inline" "synthetic" "vtune" 
+    Operating System: 7.0.0-38-generic DISTRIB_ID=Ubuntu DISTRIB_RELEASE=26.04 DISTRIB_CODENAME=resolute DISTRIB_DESCRIPTION="Ubuntu 26.04.1 LTS"
+    Computer Name: anon-linux-host
+    Result Size: 149.5 MB 
+    Collection start time: 15:13:28 08/10/2026 UTC
+    Collection stop time: 15:13:43 08/10/2026 UTC
+    Collector Type: Driverless Perf system-wide sampling
+    CPU
+        Name: Intel(R) microarchitecture code named Tigerlake
+        Frequency: 2.496 GHz
+        Logical CPU Count: 4
+        Cache Allocation Technology
+            Level 2 capability: available
+            Level 3 capability: not detected
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % done                                            

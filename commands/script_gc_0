@@ -1,0 +1,18 @@
+for f in scalar_gc.log udf_gc.log inline_gc.log; do
+  echo "=== $f ==="
+  awk '
+    /Pause Young|Pause Full|Pause Concurrent/ {
+      count++
+      # Extract pause time in ms (last field ending in ms)
+      for(i=1;i<=NF;i++) if($i ~ /^[0-9.]+ms$/) { val=$i; sub(/ms/,"",val); sum_ms+=val; if(val>max_ms) max_ms=val }
+      # Extract heap drop e.g. 128M->16M(512M)
+      for(i=1;i<=NF;i++) if($i ~ /[0-9]+M->[0-9]+M/) {
+        split($i, a, "->"); sub(/M/,"",a[1]); sub(/M.*/,"",a[2]);
+        reclaimed += (a[1] - a[2])
+      }
+    }
+    END {
+      printf "Total GC Events: %d | Total GC Pause: %.2f ms | Max Pause: %.2f ms | Total Heap Reclaimed: %d MB\n", count, sum_ms, max_ms, reclaimed
+    }
+  ' "$f"
+done

@@ -1,0 +1,274 @@
+ 
+:: initializing oneAPI environment ...
+   bash: BASH_VERSION = 5.3.9(1)-release
+   args: Using "$@" for setvars.sh arguments: 
+:: vtune -- latest
+:: oneAPI environment initialized ::
+ 
+vtune: Warning: To profile kernel modules during the session, make sure they are available in the /lib/modules/kernel_version/ location.
+vtune: Collection started. To stop the collection, either press CTRL-C or enter from another console window: vtune -r /path/to/flink-fft-benchmarks/vtune_scalar_synthetic -command stop.
+Picked up JAVA_TOOL_OPTIONS: -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2026.4/lib64/runtime:/opt/intel/oneapi/vtune/2026.4/lib64/runtime
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [SCALAR + SYNTHETIC] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akka5bb8f825-e5ea-4ad1-a3bc-c671e4d25ae7.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 SCALAR-SYNTHETIC Throughput: 28,026.91 frames/sec (Total frames processed: 50,000)
+📊 SCALAR-SYNTHETIC Throughput: 30,048.08 frames/sec (Total frames processed: 100,000)
+📊 SCALAR-SYNTHETIC Throughput: 30,845.16 frames/sec (Total frames processed: 150,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,250.00 frames/sec (Total frames processed: 200,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,509.96 frames/sec (Total frames processed: 250,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,682.33 frames/sec (Total frames processed: 300,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,800.84 frames/sec (Total frames processed: 350,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,895.38 frames/sec (Total frames processed: 400,000)
+📊 SCALAR-SYNTHETIC Throughput: 31,976.12 frames/sec (Total frames processed: 450,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,038.96 frames/sec (Total frames processed: 500,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,098.04 frames/sec (Total frames processed: 550,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,138.84 frames/sec (Total frames processed: 600,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,171.85 frames/sec (Total frames processed: 650,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,201.67 frames/sec (Total frames processed: 700,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,227.57 frames/sec (Total frames processed: 750,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,247.66 frames/sec (Total frames processed: 800,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,275.21 frames/sec (Total frames processed: 850,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,295.11 frames/sec (Total frames processed: 900,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,309.63 frames/sec (Total frames processed: 950,000)
+📊 SCALAR-SYNTHETIC Throughput: 32,327.93 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+vtune: Collection stopped.
+vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_scalar_synthetic'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-21337-anon-user-IdeaPadvtune: Executing actions 12 % Loading 'systemcollector-21337-anon-user-IdeaPadvtune: Executing actions 12 % Loading 'system-wide.perf' file                  vtune: Executing actions 12 % Loading 'userapicollector-21352-53c39f4e.trace' fvtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `libz.so.1.3.1'        vtune: Executing actions 19 % Resolving information for `libzip.so'            
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libzip.so'.
+vtune: Executing actions 19 % Resolving information for `libjava.so'           
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
+vtune: Executing actions 19 % Resolving information for `libjimage.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
+vtune: Executing actions 20 % Resolving information for `libjimage.so'         vtune: Executing actions 20 % Resolving information for `libjvm.so'            vtune: Executing actions 20 % Resolving information for `libc.so.6'            vtune: Executing actions 20 % Resolving information for `[vdso]'               vtune: Executing actions 20 % Resolving information for `ld-linux-x86-64.so.2' 
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
+vtune: Executing actions 20 % Resolving information for `vmlinux'              vtune: Executing actions 20 % Resolving information for `libamplxe_samplingmrte
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
+vtune: Executing actions 21 % Resolving information for `libamplxe_samplingmrtevtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
+vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
+vtune: Executing actions 21 % Resolving information for `[Compiled Java code]' vtune: Executing actions 21 % Resolving information for `[Dynamic code]'       vtune: Executing actions 21 % Resolving information for dangling locations     vtune: Executing actions 22 % Resolving information for dangling locations     vtune: Executing actions 22 % Resolving information for `libverify.so'         
+vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
+vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 27 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Setting data model parameters                    vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 31 % Precomputing frequently used data                vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 34 % Precomputing frequently used data                vtune: Executing actions 35 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 36 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Discarding redundant overtime data               vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 39 % Saving the result                                vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 32.970s
+    Clockticks: 148,760,000,000
+    Instructions Retired: 476,682,500,000
+    CPI Rate: 0.312
+    Retiring: 57.5% of Pipeline Slots
+        Light Operations: 53.7% of Pipeline Slots
+            FP Arithmetic: 12.2% of uOps
+                FP x87: 0.0% of uOps
+                FP Scalar: 12.2% of uOps
+                FP Vector: 0.0% of uOps
+                    128-bit FP Vector: 0.0% of uOps
+                    256-bit FP Vector: 0.0% of uOps
+                    512-bit FP Vector: 0.0% of uOps
+            Memory Operations: 17.6% of Pipeline Slots
+            Branch Instructions: 8.5% of Pipeline Slots
+            Other: 15.4% of Pipeline Slots
+                Nop Instructions: 0.2% of Pipeline Slots
+        Heavy Operations: 3.7% of Pipeline Slots
+            Few Uops Instructions: 2.2% of Pipeline Slots
+            Microcode Sequencer: 1.5% of Pipeline Slots
+                Assists: 0.0% of Pipeline Slots
+                    FP Assists: 0.0% of Pipeline Slots
+                CISC: 1.5% of Pipeline Slots
+    Front-End Bound: 6.2% of Pipeline Slots
+        Front-End Latency: 3.5% of Pipeline Slots
+            ICache Misses: 1.4% of Clockticks
+                Code L2 Hit: 0.0% of Clockticks
+                Code L2 Miss: 1.8% of Clockticks
+            ITLB Misses: 1.1% of Clockticks
+                Code STLB Hit: 0.9% of Clockticks
+                Code STLB Miss: 0.2% of Clockticks
+                    Code STLB Miss 4K: 0.2% of Clockticks
+                    Code STLB Miss 2M: 0.0% of Clockticks
+            Branch Resteers: 1.6% of Clockticks
+                Mispredicts Resteers: 1.1% of Clockticks
+                Clears Resteers: 0.0% of Clockticks
+                Unknown Branches: 0.5% of Clockticks
+            MS Switches: 2.5% of Clockticks
+            Length Changing Prefixes: 0.0% of Clockticks
+            DSB Switches: 0.6% of Clockticks
+        Front-End Bandwidth: 2.7% of Pipeline Slots
+            Front-End Bandwidth MITE: 1.8% of Pipeline Slots
+                Decoder-0 Alone: 0.4% of Pipeline Slots
+                %MITE_4wide: 1.3% of Clockticks
+            Front-End Bandwidth DSB: 4.6% of Pipeline Slots
+            Front-End Bandwidth LSD: 0.0% of Pipeline Slots
+            MS: 0.7% of Pipeline Slots
+            (Info) DSB Coverage: 67.4%
+            (Info) LSD Coverage: 27.2%
+            (Info) DSB Misses: 1.2% of Pipeline Slots
+    Bad Speculation: 4.1% of Pipeline Slots
+        Branch Mispredict: 4.1% of Pipeline Slots
+            Other Mispredicts: 0.0% of Pipeline Slots
+        Machine Clears: 0.0% of Pipeline Slots
+            Other Nukes: 0.0% of Pipeline Slots
+    Back-End Bound: 32.3% of Pipeline Slots
+     | A significant portion of pipeline slots are remaining empty. When
+     | operations take too long in the back-end, they introduce bubbles in the
+     | pipeline that ultimately cause fewer pipeline slots containing useful
+     | work to be retired per cycle than the machine is capable to support. This
+     | opportunity cost results in slower execution. Long-latency operations
+     | like divides and memory operations can cause this, as can too many
+     | operations being directed to a single execution port (for example, more
+     | multiply operations arriving in the back-end per cycle than the execution
+     | unit can support).
+     |
+        Memory Bound: 17.8% of Pipeline Slots
+            L1 Bound: 18.9% of Clockticks
+                DTLB Overhead: 1.6% of Clockticks
+                    Load STLB Hit: 1.2% of Clockticks
+                    Load STLB Miss: 0.4% of Clockticks
+                        Load STLB Miss 4K: 0.4% of Clockticks
+                        Load STLB Miss 2M: 0.0% of Clockticks
+                        Load STLB Miss 1G: 0.0% of Clockticks
+                Loads Blocked by Store Forwarding: 9.0% of Clockticks
+                L1 Latency Dependency: 32.0% of Clockticks
+                Lock Latency: 5.0% of Clockticks
+                Split Loads: 0.3% of Clockticks
+                4K Aliasing: 1.6% of Clockticks
+                FB Full: 3.4% of Clockticks
+            L2 Bound: 0.2% of Clockticks
+                L2 Hit Latency: 4.9% of Clockticks
+            L3 Bound: 0.2% of Clockticks
+                Contested Accesses: 0.0% of Clockticks
+                Data Sharing: 0.6% of Clockticks
+                L3 Latency: 2.3% of Clockticks
+                SQ Full: 0.7% of Clockticks
+            DRAM Bound: 1.9% of Clockticks
+                Memory Bandwidth: 1.4% of Clockticks
+                Memory Latency: 3.9% of Clockticks
+            Store Bound: 2.4% of Clockticks
+                Store Latency: 7.1% of Clockticks
+                False Sharing: 0.0% of Clockticks
+                Split Stores: 0.0%
+                Streaming Stores: 0.0% of Clockticks
+                DTLB Store Overhead: 0.6% of Clockticks
+                    Store STLB Hit: 0.6% of Clockticks
+                    Store STLB Miss: 0.1% of Clockticks
+                        Store STLB Miss 4K: 0.0% of Clockticks
+                        Store STLB Miss 2M: 0.0% of Clockticks
+                        Store STLB Miss 1G: 0.0% of Clockticks
+        Core Bound: 14.5% of Pipeline Slots
+         | This metric represents how much Core non-memory issues were of a
+         | bottleneck. Shortage in hardware compute resources, or dependencies
+         | software's instructions are both categorized under Core Bound. Hence
+         | it may indicate the machine ran out of an OOO resources, certain
+         | execution units are overloaded or dependencies in program's data- or
+         | instruction- flow are limiting the performance (e.g. FP-chained long-
+         | latency arithmetic operations).
+         |
+            Divider: 0.0% of Clockticks
+                FP Divider: 0.0% of Clockticks
+                INT Divider: 0.0% of Clockticks
+            Serializing Operations: 0.7% of Clockticks
+                Slow Pause: 0.0% of Clockticks
+            Port Utilization: 15.1% of Clockticks
+             | Issue: A significant fraction of cycles was stalled due to Core
+             | non-divider-related issues.
+             | 
+             | Tips: Use vectorization to reduce pressure on the execution ports
+             | as multiple elements are calculated with same uOp.
+             |
+                Cycles of 0 Ports Utilized: 0.4% of Clockticks
+                    Mixing Vectors: 0.0% of Clockticks
+                Cycles of 1 Port Utilized: 10.7% of Clockticks
+                 | This metric represents cycles fraction where the CPU executed
+                 | total of 1 uop per cycle on all execution ports (Logical
+                 | Processor cycles since ICL, Physical Core cycles otherwise).
+                 | This can be due to heavy data-dependency among software
+                 | instructions, or oversubscribing a particular hardware
+                 | resource. In some other cases with high 1_Port_Utilized and
+                 | L1 Bound, this metric can point to L1 data-cache latency
+                 | bottleneck that may not necessarily manifest with complete
+                 | execution starvation (due to the short L1 latency e.g.
+                 | walking a linked list) - looking at the assembly can be
+                 | helpful. Note that this metric value may be highlighted due
+                 | to L1 Bound issue.
+                 |
+                Cycles of 2 Ports Utilized: 7.1% of Clockticks
+                 | This metric represents cycles fraction CPU executed total of
+                 | 2 uops per cycle on all execution ports (Logical Processor
+                 | cycles since ICL, Physical Core cycles otherwise). Tip: Loop
+                 | Vectorization - most compilers feature auto-Vectorization
+                 | options today- reduces pressure on the execution ports as
+                 | multiple elements are calculated with same uop.
+                 |
+                Cycles of 3+ Ports Utilized: 55.7% of Clockticks
+                 | This metric represents Core cycles fraction CPU executed
+                 | total of 3 or more uops per cycle on all execution ports
+                 | (Logical Processor cycles since ICL, Physical Core cycles
+                 | otherwise).
+                 |
+                    ALU Operation Utilization: 44.3% of Clockticks
+                     | CPU dispatched uops on execution ports for ALU operations
+                     | during significant fraction of Core cycles.
+                     |
+                        Port 0: 44.5% of Clockticks
+                         | This metric represents Core cycles fraction CPU
+                         | dispatched uops on execution port 0 (SNB+: ALU;
+                         | HSW+:ALU and 2nd branch)
+                         |
+                        Port 1: 38.7% of Clockticks
+                         | This metric represents Core cycles fraction CPU
+                         | dispatched uops on execution port 1 (ALU)
+                         |
+                        Port 5: 43.3% of Clockticks
+                         | This metric represents Core cycles fraction CPU
+                         | dispatched uops on execution port 5 (SNB+: Branches
+                         | and ALU; HSW+: ALU). See the section 'Handling Port 5
+                         | Pressure' in Optimization Manual
+                         |
+                        Port 6: 50.8% of Clockticks
+                         | This metric represents Core cycles fraction CPU
+                         | dispatched uops on execution port 6 (Branches and
+                         | simple ALU)
+                         |
+                    Load Operation Utilization: 41.7% of Clockticks
+                    Store Operation Utilization: 13.0% of Clockticks
+                Vector Capacity Usage (FPU): 6.3%
+                 | Vector Capacity Usage is low, which usually indicates the use
+                 | of floating point scalar instructions or vector instructions
+                 | with partial vector capacity. Explore the instruction mix
+                 | breakdown to learn more about vectorized code.
+                 |
+    Average CPU Frequency: 9.011 GHz
+    Total Thread Count: 86
+    Paused Time: 0s
+Effective CPU Utilization: 12.5%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.501 out of 4
+Collection and Platform Info
+    Application Command Line: java "--add-modules" "jdk.incubator.vector" "--add-opens" "java.base/java.nio=ALL-UNNAMED" "-cp" "target/benchmarks.jar" "org.apache.flink.fft.pipeline.LocalFlinkFftDriver" "scalar" "synthetic" "throughput" 
+    Operating System: 7.0.0-38-generic DISTRIB_ID=Ubuntu DISTRIB_RELEASE=26.04 DISTRIB_CODENAME=resolute DISTRIB_DESCRIPTION="Ubuntu 26.04.1 LTS"
+    Computer Name: anon-linux-host
+    Result Size: 133.8 MB 
+    Collection start time: 13:13:14 10/12/2026 UTC
+    Collection stop time: 13:13:47 10/12/2026 UTC
+    Collector Type: Driverless Perf system-wide sampling
+    CPU
+        Name: Intel(R) microarchitecture code named Tigerlake
+        Frequency: 2.496 GHz
+        Logical CPU Count: 4
+        Cache Allocation Technology
+            Level 2 capability: available
+            Level 3 capability: not detected
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
