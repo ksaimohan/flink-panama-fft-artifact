@@ -12,8 +12,9 @@ This repository contains the complete source code, Maven build configuration, ex
 ├── README.md                                # Reproduction guide and file-to-table index
 ├── src/
 │   ├── main/java/org/apache/flink/fft/
-│   │   ├── kernel/
-│   │   │   ├── ScalarCooleyTukeyDIT.java        # Stage-unrolled scalar radix-2 DIT baseline (Math.fma, off-heap)
+│   │   ├── scalar/
+│   │   │   └── ScalarCooleyTukeyDIT.java        # Stage-unrolled scalar radix-2 DIT baseline (Math.fma, off-heap)
+│   │   ├── vector/
 │   │   │   └── VectorizedCooleyTukeyDIF.java    # Split-planar 64B-aligned AVX-512 radix-2 DIF kernel (Panama Vector API)
 │   │   ├── benchmark/
 │   │   │   ├── FftFinalPerformanceHarness.java  # Tier 1 standalone JMH harness (Scalar DIT vs. Vectorized DIF, N=1024)
@@ -27,26 +28,40 @@ This repository contains the complete source code, Maven build configuration, ex
 │   ├── kafka_broker_start.sh                    # Starts Apache Kafka broker on localhost:9092
 │   ├── kafka_topic_create.sh                    # Creates single-partition topic `librespeech-audio-stream`
 │   ├── kafka_topic_delete.sh                    # Deletes topic `librespeech-audio-stream` between clean runs
-│   ├── allcmd0                                  # Standalone JMH throughput, perfnorm, and VTune uarch-exploration
-│   ├── allcmd1, allcmd2                         # Flink Vectorized UDF (synthetic & Kafka) throughput, perf, and VTune
-│   ├── allcmd3, allcmd4                         # Flink Vectorized Inline (synthetic & Kafka) throughput, perf, and VTune
-│   ├── allcmdscalar1of3 .. 3of3                 # Flink Scalar UDF (synthetic & Kafka) throughput and VTune
+│   ├── flink_standalonecmd                      # Standalone JMH throughput, perfnorm, and VTune uarch-exploration
+│   ├── flink_end2endcmd_scalar_synthetic        # Flink Scalar UDF (synthetic) throughput and VTune
+│   ├── flink_end2endcmd_scalar_kafka            # Flink Scalar UDF (Kafka) throughput and VTune
+│   ├── flink_end2endcmd_udf_synthetic           # Flink Vectorized UDF (synthetic) throughput, perf, and VTune
+│   ├── flink_end2endcmd_udf_kafka               # Flink Vectorized UDF (Kafka) throughput, perf, and VTune
+│   ├── flink_end2endcmd_inline_synthetic        # Flink Vectorized Inline (synthetic) throughput, perf, and VTune
+│   ├── flink_end2endcmd_inline_kafka            # Flink Vectorized Inline (Kafka) throughput, perf, and VTune
 │   ├── flink_ablationcmd                        # Standalone 7-way pairwise JMH ablation benchmark command
-│   ├── flink_checkpointcmd, flink_scalar_checkpointcmd  # Stateful EXACTLY_ONCE checkpointing & watermark commands
-│   ├── flink_catchupcmd_1, _3, _5               # 30-second Kafka backlog pre-population & OS page-cache drain commands
-│   ├── flink_gccmd_0, _2, _4                    # Unified GC Logging (-Xlog:gc*) & JFR recording commands (Scalar/UDF/Inline)
+│   ├── flink_checkpointcmd_inline_synthetic     # Stateful EXACTLY_ONCE checkpointing & watermark command (Vectorized Inline)
+│   ├── flink_checkpointcmd_scalar_synthetic     # Stateful EXACTLY_ONCE checkpointing & watermark command (Scalar Inline)
+│   ├── flink_catchupcmd_udf_kafka               # 30-second Kafka backlog pre-population & OS page-cache drain (Vectorized UDF)
+│   ├── flink_catchupcmd_inline_kafka            # 30-second Kafka backlog pre-population & OS page-cache drain (Vectorized Inline)
+│   ├── flink_catchupcmd_scalar_kafka            # 30-second Kafka backlog pre-population & OS page-cache drain (Scalar UDF)
+│   ├── flink_gccmd_scalar_synthetic             # Unified GC Logging (-Xlog:gc*) & JFR recording command (Scalar UDF)
+│   ├── flink_gccmd_udf_synthetic                # Unified GC Logging (-Xlog:gc*) & JFR recording command (Vectorized UDF)
+│   ├── flink_gccmd_inline_synthetic             # Unified GC Logging (-Xlog:gc*) & JFR recording command (Vectorized Inline)
 │   └── script_gc_0, script_gc_1                 # awk/jfr summary aggregation scripts
 └── results/                                 # Raw unedited output logs corresponding to Paper Tables 3–7
-    ├── allresult0                               # Standalone JMH + perfnorm + VTune telemetry (Table 3, Fig. 7a)
+    ├── flink_standaloneresult                   # Standalone JMH + perfnorm + VTune telemetry (Table 3, Fig. 7a)
     ├── flink_ablationresult                     # 7-way pairwise JMH ablation throughput scores (Table 4)
-    ├── allresultsscalar1of3 .. 3of3             # Flink Scalar UDF throughput & VTune reports (Table 5, Fig. 7b)
-    ├── allresult1, allresult2                   # Flink Vectorized UDF throughput & VTune reports (Table 5, Fig. 7b)
-    ├── allresult3, allresult4                   # Flink Vectorized Inline throughput, perf & VTune reports (Table 5, Fig. 7b)
+    ├── flink_end2endresult_scalar_synthetic     # Flink Scalar UDF (synthetic) throughput & VTune report (Table 5, Fig. 7b)
+    ├── flink_end2endresult_scalar_kafka         # Flink Scalar UDF (Kafka) throughput & VTune report (Table 5, Fig. 7b)
+    ├── flink_end2endresult_udf_synthetic        # Flink Vectorized UDF (synthetic) throughput & VTune report (Table 5, Fig. 7b)
+    ├── flink_end2endresult_udf_kafka            # Flink Vectorized UDF (Kafka) throughput & VTune report (Table 5, Fig. 7b)
+    ├── flink_end2endresult_inline_synthetic     # Flink Vectorized Inline (synthetic) throughput, perf & VTune report (Table 5, Fig. 7b)
+    ├── flink_end2endresult_inline_kafka         # Flink Vectorized Inline (Kafka) throughput, perf & VTune report (Table 5, Fig. 7b)
     ├── scalar_gc.log, udf_gc.log, inline_gc.log # Raw HotSpot G1 Unified GC logs (1,000,000 frames, Table 6)
     ├── scalar_gc.jfr, udf_gc.jfr, inline_gc.jfr # Raw Java Flight Recorder recordings (1,000,000 frames, Table 6)
     ├── report_gc_0, report_gc_1                 # Aggregated GC & JFR pause/reclamation tables (Table 6)
-    ├── flink_catchupresult_1, _3, _5            # 30-second Kafka backlog catch-up logs (28,786 frames, Table 6)
-    └── flink_checkpointresult, flink_scalar_checkpointresult # Stateful EXACTLY_ONCE checkpointing logs (Table 7)
+    ├── flink_catchupresult_udf_kafka            # 30-second Kafka backlog catch-up log: Vectorized UDF (28,786 frames, Table 6)
+    ├── flink_catchupresult_inline_kafka         # 30-second Kafka backlog catch-up log: Vectorized Inline (28,786 frames, Table 6)
+    ├── flink_catchupresult_scalar_kafka         # 30-second Kafka backlog catch-up log: Scalar UDF (28,786 frames, Table 6)
+    ├── flink_checkpointresult_inline_synthetic  # Stateful EXACTLY_ONCE checkpointing log: Vectorized Inline (Table 7)
+    └── flink_checkpointresult_scalar_synthetic  # Stateful EXACTLY_ONCE checkpointing log: Scalar Inline (Table 7)
 ```
 
 ---
@@ -79,8 +94,8 @@ Runs `FftFinalPerformanceHarness` (`N=1024`, 5 warmup iterations, 10 measurement
 java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED \
      -cp target/benchmarks.jar org.apache.flink.fft.benchmark.FftFinalPerformanceHarness verify
 
-# Throughput, Linux perfnorm, and VTune profiling (see commands/allcmd0 -> results/allresult0)
-bash commands/allcmd0
+# Throughput, Linux perfnorm, and VTune profiling (see commands/flink_standalonecmd -> results/flink_standaloneresult)
+bash commands/flink_standalonecmd
 ```
 
 ### B. Controlled 5-Factor Pairwise Ablation Study (Table 4)
@@ -99,6 +114,7 @@ java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAM
 
 ```bash
 # 1. Synthetic in-memory stream (1,000,000 frames, N=1024)
+# See commands/flink_end2endcmd_{scalar,udf,inline}_synthetic -> results/flink_end2endresult_{scalar,udf,inline}_synthetic
 java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED \
      -Xms16g -Xmx16g -cp target/benchmarks.jar \
      org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar synthetic throughput
@@ -112,41 +128,52 @@ java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAM
 # 2. Initialize Apache Kafka 3.7.0 & Topic Lifecycle (from Kafka installation root)
 bin/zookeeper-server-start.sh config/zookeeper.properties &     # commands/kafka_zookeeper_start.sh
 bin/kafka-server-start.sh config/server.properties &            # commands/kafka_broker_start.sh
-bin/kafka-topics.sh --create --bootstrap-server localhost:9092 \
-    --topic librespeech-audio-stream --partitions 1 --replication-factor 1  # commands/kafka_topic_create.sh
+bin/kafka-topics.sh --create --bootstrap-server localhost:9092 
+--topic librespeech-audio-stream --partitions 1 --replication-factor 1  # commands/kafka_topic_create.sh
 
-# Reset topic between runs (optional):
-# bin/kafka-topics.sh --bootstrap-server localhost:9092 --delete --topic librespeech-audio-stream  # commands/kafka_topic_delete.sh
+Reset topic between runs (optional):
 
-# 3. Distributed LibriSpeech Kafka ingestion (start producer before each Flink consumer mode)
+
+bin/kafka-topics.sh --bootstrap-server localhost:9092 --delete --topic librespeech-audio-stream  # commands/kafka_topic_delete.sh
+
+
+3. Distributed LibriSpeech Kafka ingestion (start producer before each Flink consumer mode)
+
+
+See commands/flink_end2endcmd_{scalar,udf,inline}kafka -> results/flink_end2endresult{scalar,udf,inline}_kafka
+
 python3 src/scripts/librespeech_producer.py
-java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED \
-     -Xms16g -Xmx16g -cp target/benchmarks.jar \
-     org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar kafka throughput
-java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED \
-     -Xms16g -Xmx16g -cp target/benchmarks.jar \
-     org.apache.flink.fft.pipeline.LocalFlinkFftDriver udf kafka throughput
-java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED \
-     -Xms16g -Xmx16g -cp target/benchmarks.jar \
-     org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline kafka throughput
+java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED 
+-Xms16g -Xmx16g -cp target/benchmarks.jar 
+org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar kafka throughput
+java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED 
+-Xms16g -Xmx16g -cp target/benchmarks.jar 
+org.apache.flink.fft.pipeline.LocalFlinkFftDriver udf kafka throughput
+java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED 
+-Xms16g -Xmx16g -cp target/benchmarks.jar 
+org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline kafka throughput
 ```
 
-### D. JVM Memory Telemetry & 30-Second Kafka Backlog Catch-Up (Table 6)
-```bash
-# Unified GC Logging (-Xlog:gc*) and Java Flight Recorder (JFR) over 1,000,000 frames
-bash commands/flink_gccmd_0        # Scalar UDF
-bash commands/flink_gccmd_2        # Vectorized UDF
-bash commands/flink_gccmd_4        # Vectorized Inline
+D. JVM Memory Telemetry & 30-Second Kafka Backlog Catch-Up (Table 6)
 
-# Aggregate GC log and JFR summary metrics (produces results/report_gc_0 and results/report_gc_1)
+```bash
+
+Unified GC Logging (-Xlog:gc*) and Java Flight Recorder (JFR) over 1,000,000 frames
+
+bash commands/flink_gccmd_scalar_synthetic   # Scalar UDF
+bash commands/flink_gccmd_udf_synthetic      # Vectorized UDF
+bash commands/flink_gccmd_inline_synthetic   # Vectorized Inline
+
+Aggregate GC log and JFR summary metrics (produces results/report_gc_0 and results/report_gc_1)
+
 bash commands/script_gc_0 > results/report_gc_0
 bash commands/script_gc_1 > results/report_gc_1
 
-# 30-second Kafka pre-buffering (28,786 frames) & OS page-cache backlog drain
-bash commands/flink_catchupcmd_1   # Vectorized UDF
-bash commands/flink_catchupcmd_3   # Vectorized Inline
-Use code with caution.
-bash commands/flink_catchupcmd_5   # Scalar UDF
+30-second Kafka pre-buffering (28,786 frames) & OS page-cache backlog drain
+
+bash commands/flink_catchupcmd_udf_kafka     # Vectorized UDF
+bash commands/flink_catchupcmd_inline_kafka  # Vectorized Inline
+bash commands/flink_catchupcmd_scalar_kafka  # Scalar UDF
 ```
 
 E. Stateful EXACTLY_ONCE Checkpointing & Event-Time Watermarks (Table 7)
@@ -154,11 +181,14 @@ E. Stateful EXACTLY_ONCE Checkpointing & Event-Time Watermarks (Table 7)
 Evaluates CheckpointedVectorizedInlineOperator and CheckpointedScalarInlineOperator with 500 ms EXACTLY_ONCE barriers, 200 ms bounded out-of-orderness watermarks, and 4,096 B ListState<byte[]> window snapshots (excluding 81,920 B static twiddle LUTs):
 ```bash
 
-See commands/flink_checkpointcmd & commands/flink_scalar_checkpointcmd
+See commands/flink_checkpointcmd_inline_synthetic -> results/flink_checkpointresult_inline_synthetic
 
 java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED 
 -Xms16g -Xmx16g -cp target/benchmarks.jar 
 org.apache.flink.fft.pipeline.LocalFlinkFftDriver inline synthetic checkpoint
+
+See commands/flink_checkpointcmd_scalar_synthetic -> results/flink_checkpointresult_scalar_synthetic
+
 java --add-modules=jdk.incubator.vector --add-opens=java.base/java.nio=ALL-UNNAMED 
 -Xms16g -Xmx16g -cp target/benchmarks.jar 
 org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar synthetic checkpoint

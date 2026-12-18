@@ -1,4 +1,77 @@
- 
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [SCALAR + KAFKA] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkad43b6927-a976-4bf9-9a29-d179e9c226a0.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 SCALAR-KAFKA Throughput: 1,030.38 frames/sec (Total frames processed: 50,000)
+📊 SCALAR-KAFKA Throughput: 1,000.06 frames/sec (Total frames processed: 100,000)
+📊 SCALAR-KAFKA Throughput: 990.89 frames/sec (Total frames processed: 150,000)
+📊 SCALAR-KAFKA Throughput: 990.11 frames/sec (Total frames processed: 200,000)
+📊 SCALAR-KAFKA Throughput: 990.11 frames/sec (Total frames processed: 250,000)
+📊 SCALAR-KAFKA Throughput: 990.09 frames/sec (Total frames processed: 300,000)
+📊 SCALAR-KAFKA Throughput: 989.96 frames/sec (Total frames processed: 350,000)
+📊 SCALAR-KAFKA Throughput: 989.92 frames/sec (Total frames processed: 400,000)
+📊 SCALAR-KAFKA Throughput: 989.93 frames/sec (Total frames processed: 450,000)
+📊 SCALAR-KAFKA Throughput: 989.39 frames/sec (Total frames processed: 500,000)
+📊 SCALAR-KAFKA Throughput: 989.13 frames/sec (Total frames processed: 550,000)
+📊 SCALAR-KAFKA Throughput: 989.04 frames/sec (Total frames processed: 600,000)
+📊 SCALAR-KAFKA Throughput: 989.05 frames/sec (Total frames processed: 650,000)
+📊 SCALAR-KAFKA Throughput: 989.04 frames/sec (Total frames processed: 700,000)
+📊 SCALAR-KAFKA Throughput: 989.04 frames/sec (Total frames processed: 750,000)
+📊 SCALAR-KAFKA Throughput: 989.08 frames/sec (Total frames processed: 800,000)
+📊 SCALAR-KAFKA Throughput: 989.02 frames/sec (Total frames processed: 850,000)
+📊 SCALAR-KAFKA Throughput: 989.12 frames/sec (Total frames processed: 900,000)
+📊 SCALAR-KAFKA Throughput: 989.21 frames/sec (Total frames processed: 950,000)
+📊 SCALAR-KAFKA Throughput: 989.13 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+
+WARNING: Using incubator modules: jdk.incubator.vector
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+🚀 Running Pipeline [SCALAR + KAFKA] in THROUGHPUT Mode (Limit: 1,000,000 frames)...
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/tmp/flink-rpc-akkabf40d1fa-4c7e-42d4-b20e-b399cc86e9ce.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+📊 SCALAR-KAFKA Throughput: 1,101.20 frames/sec (Total frames processed: 50,000)
+📊 SCALAR-KAFKA Throughput: 1,038.63 frames/sec (Total frames processed: 100,000)
+📊 SCALAR-KAFKA Throughput: 1,020.64 frames/sec (Total frames processed: 150,000)
+📊 SCALAR-KAFKA Throughput: 1,012.05 frames/sec (Total frames processed: 200,000)
+📊 SCALAR-KAFKA Throughput: 1,005.87 frames/sec (Total frames processed: 250,000)
+📊 SCALAR-KAFKA Throughput: 1,002.77 frames/sec (Total frames processed: 300,000)
+📊 SCALAR-KAFKA Throughput: 1,000.21 frames/sec (Total frames processed: 350,000)
+📊 SCALAR-KAFKA Throughput: 998.30 frames/sec (Total frames processed: 400,000)
+📊 SCALAR-KAFKA Throughput: 997.03 frames/sec (Total frames processed: 450,000)
+📊 SCALAR-KAFKA Throughput: 995.83 frames/sec (Total frames processed: 500,000)
+📊 SCALAR-KAFKA Throughput: 994.42 frames/sec (Total frames processed: 550,000)
+📊 SCALAR-KAFKA Throughput: 993.70 frames/sec (Total frames processed: 600,000)
+📊 SCALAR-KAFKA Throughput: 992.91 frames/sec (Total frames processed: 650,000)
+📊 SCALAR-KAFKA Throughput: 992.20 frames/sec (Total frames processed: 700,000)
+📊 SCALAR-KAFKA Throughput: 991.59 frames/sec (Total frames processed: 750,000)
+📊 SCALAR-KAFKA Throughput: 991.10 frames/sec (Total frames processed: 800,000)
+📊 SCALAR-KAFKA Throughput: 990.82 frames/sec (Total frames processed: 850,000)
+📊 SCALAR-KAFKA Throughput: 990.54 frames/sec (Total frames processed: 900,000)
+📊 SCALAR-KAFKA Throughput: 990.34 frames/sec (Total frames processed: 950,000)
+📊 SCALAR-KAFKA Throughput: 990.15 frames/sec (Total frames processed: 1,000,000)
+🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
+
+ Performance counter stats for 'java --add-modules jdk.incubator.vector --add-opens java.base/java.nio=ALL-UNNAMED -cp target/benchmarks.jar org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar kafka throughput':
+
+   240,649,559,315      cycles                                                                
+   496,143,599,810      instructions                                                          
+     4,160,034,525      cache-references                                                      
+     1,140,604,586      cache-misses                                                          
+
+    1012.044398633 seconds time elapsed
+
+      57.134478000 seconds user
+       5.979213000 seconds sys
+
 :: initializing oneAPI environment ...
    bash: BASH_VERSION = 5.3.9(1)-release
    args: Using "$@" for setvars.sh arguments: 
@@ -40,36 +113,112 @@ WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 🏁 Target frame threshold reached (1,000,000). Exiting process cleanly...
 vtune: Collection stopped.
 vtune: Using result path `/path/to/flink-fft-benchmarks/vtune_scalar_kafka'
-vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-22109-anon-user-IdeaPadvtune: Executing actions 12 % Loading 'systemcollector-22109-anon-user-IdeaPadvtune: Executing actions 12 % Loading 'system-wide.perf' file                  vtune: Executing actions 12 % Loading 'userapicollector-22124-31c15236.trace' fvtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `[Dynamic code]'       vtune: Executing actions 19 % Resolving information for `libnio.so'            
+
+vtune: Executing actions  0 %                                                  
+vtune: Executing actions  0 % Finalizing results                               
+vtune: Executing actions  0 % Finalizing the result                            
+vtune: Executing actions  0 % Clearing the database                            
+vtune: Executing actions  7 % Clearing the database                            
+vtune: Executing actions  7 % Loading raw data to the database                 
+vtune: Executing actions  7 % Loading 'systemcollector-22109-anon-user-linux-host
+vtune: Executing actions 12 % Loading 'systemcollector-22109-anon-user-linux-host
+vtune: Executing actions 12 % Loading 'system-wide.perf' file                  
+vtune: Executing actions 12 % Loading 'userapicollector-22124-31c15236.trace' f
+vtune: Executing actions 12 % Updating precomputed scalar metrics              
+vtune: Executing actions 14 % Updating precomputed scalar metrics              
+vtune: Executing actions 14 % Processing profile metrics and debug information 
+vtune: Executing actions 19 % Processing profile metrics and debug information 
+vtune: Executing actions 19 % Setting data model parameters                    
+vtune: Executing actions 19 % Resolving module symbols                         
+vtune: Executing actions 19 % Resolving information for `[Dynamic code]'       
+vtune: Executing actions 19 % Resolving information for `libnio.so'            
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libnio.so'.
-vtune: Executing actions 19 % Resolving information for `libjimage.so'         
+
+vtune: Executing actions 19 % Resolving information for `libjimage.so'         
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjimage.so'.
-vtune: Executing actions 19 % Resolving information for `libjava.so'           
+
+vtune: Executing actions 19 % Resolving information for `libjava.so'           
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libjava.so'.
 vtune: Warning: Cannot locate file `i915.ko'.
-vtune: Executing actions 19 % Resolving information for `i915'                 vtune: Executing actions 19 % Resolving information for `[Compiled Java code]' vtune: Executing actions 20 % Resolving information for `[Compiled Java code]' vtune: Executing actions 20 % Resolving information for `vmlinux'              vtune: Executing actions 20 % Resolving information for `libjvm.so'            
+
+vtune: Executing actions 19 % Resolving information for `i915'                 
+vtune: Executing actions 19 % Resolving information for `[Compiled Java code]' 
+vtune: Executing actions 20 % Resolving information for `[Compiled Java code]' 
+vtune: Executing actions 20 % Resolving information for `vmlinux'              
+vtune: Executing actions 20 % Resolving information for `libjvm.so'            
 vtune: Warning: Cannot locate debugging information for the Linux kernel. Source-level analysis will not be possible. Function-level analysis will be limited to kernel symbol tables. See the Enabling Linux Kernel Analysis topic in the product online help for instructions.
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/server/libjvm.so'.
-vtune: Executing actions 20 % Resolving information for `libc.so.6'            
+
+vtune: Executing actions 20 % Resolving information for `libc.so.6'            
 vtune: Warning: Cannot locate file `lp.ko'.
-vtune: Executing actions 20 % Resolving information for `lp'                   
+
+vtune: Executing actions 20 % Resolving information for `lp'                   
 vtune: Warning: Cannot locate file `i2c_hid.ko'.
-vtune: Executing actions 20 % Resolving information for `i2c_hid'              vtune: Executing actions 20 % Resolving information for `libamplxe_samplingmrte
+
+vtune: Executing actions 20 % Resolving information for `i2c_hid'              
+vtune: Executing actions 20 % Resolving information for `libamplxe_samplingmrte
 vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libamplxe_samplingmrte_javaprof_1.0.so'.
-vtune: Executing actions 20 % Resolving information for `libittnotify_collector
+
+vtune: Executing actions 20 % Resolving information for `libittnotify_collector
 vtune: Warning: Cannot locate debugging information for file `/opt/intel/oneapi/vtune/2026.4/lib64/runtime/libittnotify_collector.so'.
-vtune: Executing actions 21 % Resolving information for `libittnotify_collectorvtune: Executing actions 21 % Resolving information for `libmanagement.so'     
+
+vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Executing actions 21 % Resolving information for `libmanagement.so'     
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libmanagement.so'.
-vtune: Executing actions 21 % Resolving information for `libzip.so'            
+
+vtune: Executing actions 21 % Resolving information for `libzip.so'            
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libzip.so'.
-vtune: Executing actions 21 % Resolving information for `libnet.so'            
+
+vtune: Executing actions 21 % Resolving information for `libnet.so'            
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libnet.so'.
-vtune: Executing actions 21 % Resolving information for `libverify.so'         
+
+vtune: Executing actions 21 % Resolving information for `libverify.so'         
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/jvm/java-25-openjdk-amd64/lib/libverify.so'.
 vtune: Warning: Cannot locate file `kvm.ko'.
-vtune: Executing actions 21 % Resolving information for `kvm'                  vtune: Executing actions 21 % Resolving information for `[vdso]'               vtune: Executing actions 22 % Resolving information for `[vdso]'               vtune: Executing actions 22 % Resolving information for `ld-linux-x86-64.so.2' vtune: Executing actions 22 % Resolving information for `libz.so.1.3.1'        
+
+vtune: Executing actions 21 % Resolving information for `kvm'                  
+vtune: Executing actions 21 % Resolving information for `[vdso]'               
+vtune: Executing actions 22 % Resolving information for `[vdso]'               
+vtune: Executing actions 22 % Resolving information for `ld-linux-x86-64.so.2' 
+vtune: Executing actions 22 % Resolving information for `libz.so.1.3.1'        
 vtune: Warning: Cannot locate debugging information for file `/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'.
-vtune: Executing actions 22 % Resolving information for dangling locations     vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 27 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Setting data model parameters                    vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 31 % Precomputing frequently used data                vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 34 % Precomputing frequently used data                vtune: Executing actions 35 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 36 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Discarding redundant overtime data               vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 39 % Saving the result                                vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 49 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 1044.174s
+
+vtune: Executing actions 22 % Resolving information for dangling locations     
+vtune: Executing actions 22 % Resolving bottom user stack information          
+vtune: Executing actions 23 % Resolving bottom user stack information          
+vtune: Executing actions 23 % Resolving thread name information                
+vtune: Executing actions 24 % Resolving thread name information                
+vtune: Executing actions 24 % Resolving call target names for dynamic code     
+vtune: Executing actions 25 % Resolving call target names for dynamic code     
+vtune: Executing actions 25 % Resolving interrupt name information             
+vtune: Executing actions 26 % Resolving interrupt name information             
+vtune: Executing actions 26 % Processing profile metrics and debug information 
+vtune: Executing actions 27 % Processing profile metrics and debug information 
+vtune: Executing actions 28 % Processing profile metrics and debug information 
+vtune: Executing actions 29 % Processing profile metrics and debug information 
+vtune: Executing actions 30 % Processing profile metrics and debug information 
+vtune: Executing actions 30 % Setting data model parameters                    
+vtune: Executing actions 30 % Precomputing frequently used data                
+vtune: Executing actions 30 % Precomputing frequently used data                
+vtune: Executing actions 31 % Precomputing frequently used data                
+vtune: Executing actions 32 % Precomputing frequently used data                
+vtune: Executing actions 33 % Precomputing frequently used data                
+vtune: Executing actions 34 % Precomputing frequently used data                
+vtune: Executing actions 35 % Precomputing frequently used data                
+vtune: Executing actions 36 % Precomputing frequently used data                
+vtune: Executing actions 36 % Updating precomputed scalar metrics              
+vtune: Executing actions 37 % Updating precomputed scalar metrics              
+vtune: Executing actions 37 % Discarding redundant overtime data               
+vtune: Executing actions 39 % Discarding redundant overtime data               
+vtune: Executing actions 39 % Saving the result                                
+vtune: Executing actions 41 % Saving the result                                
+vtune: Executing actions 42 % Saving the result                                
+vtune: Executing actions 49 % Saving the result                                
+vtune: Executing actions 50 % Saving the result                                
+vtune: Executing actions 50 % Generating a report                              
+vtune: Executing actions 50 % Setting data model parameters                    
+vtune: Executing actions 75 % Setting data model parameters                    
+vtune: Executing actions 75 % Generating a report                              Elapsed Time: 1044.174s
     Clockticks: 243,570,000,000
     Instructions Retired: 346,072,500,000
     CPI Rate: 0.704
@@ -317,4 +466,7 @@ If you want to skip descriptions of detected performance issues in the report,
 enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
 Alternatively, you may view the report in the csv format: vtune -report
 <report_name> -format=csv.
-vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
+
+vtune: Executing actions 100 % Generating a report                             
+vtune: Executing actions 100 % done          
+
