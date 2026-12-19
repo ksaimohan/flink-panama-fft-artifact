@@ -1,0 +1,11 @@
+# Force the system to explicitly strip out the JVMTI tracing framework from the JVM target loop forks
+unset JAVA_TOOL_OPTIONS
+vtune -collect uarch-exploration \
+-knob collect-bad-speculation=false \
+-result-dir ./vtune_fft_standalone_results \
+-- java --add-modules jdk.incubator.vector \
+--add-opens java.base/java.nio=ALL-UNNAMED \
+-Djmh.ignoreLock=true \
+-cp target/benchmarks.jar \
+org.openjdk.jmh.Main org.apache.flink.fft.benchmark.FftFinalPerformanceHarness \
+-f 1 -wi 3 -i 5 -jvmArgs "-Djava.tool.options="

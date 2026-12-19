@@ -10,11 +10,4 @@ perf stat -e cycles,instructions,cache-references,cache-misses \
    java --add-modules jdk.incubator.vector --add-opens java.base/java.nio=ALL-UNNAMED \
    -cp target/benchmarks.jar \
    org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar synthetic throughput
-sudo bash -c "source /opt/intel/oneapi/setvars.sh && PATH=\$PATH:\$(dirname \$(which java)) ./flink_vtunecmd_4"
-vtune -collect uarch-exploration \
-   -knob collect-bad-speculation=false \
-   -result-dir ./vtune_scalar_synthetic \
-   -- java --add-modules jdk.incubator.vector \
-   --add-opens java.base/java.nio=ALL-UNNAMED \
-   -cp target/benchmarks.jar org.apache.flink.fft.pipeline.LocalFlinkFftDriver scalar synthetic throughput
-
+sudo bash -c "source /opt/intel/oneapi/setvars.sh && PATH=\$PATH:\$(dirname \$(which java)) ./flink_vtunecmd_scalar_synthetic"
